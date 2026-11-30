@@ -179,11 +179,9 @@ class OpenAIScraper(EnhancedBaseScraper):
                     self.parse_date(row[notice_idx]) or announcement_date
                 )
 
-            shutdown_date = row_announcement_date
+            shutdown_date = "" if shutdown_idx is not None else row_announcement_date
             if shutdown_idx is not None and shutdown_idx < len(row):
-                parsed_date = self.parse_date(row[shutdown_idx])
-                if parsed_date:
-                    shutdown_date = parsed_date
+                shutdown_date = self.parse_date(row[shutdown_idx]) or ""
             if not shutdown_date:
                 continue
 

@@ -94,6 +94,7 @@ Each model has one of three lifecycle states.
 | Shutdown date    | Affected model                    | Status     | Recommended replacement | Notice date  |
 | ---------------- | --------------------------------- | ---------- | ----------------------- | ------------ |
 | **Dec 11, 2026** | `gpt-5-nano`, `gpt-5-nano-2025-08-07` | Deprecated | `gpt-6-luna`            | Jun 11, 2026 |
+| TBD              | `gpt-x`                           | Deprecated | `gpt-y`                 | Jun 11, 2026 |
 
 ## Feature and endpoint deprecations
 
@@ -123,6 +124,7 @@ Each model has one of three lifecycle states.
     items = OpenAIScraper().extract_structured_deprecations(markdown)
     by_model = {item.model_id: item for item in items}
 
+    assert "gpt-x" not in by_model
     assert set(by_model) == {
         "gpt-5-nano",
         "gpt-5-nano-2025-08-07",
