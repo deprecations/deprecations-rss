@@ -104,7 +104,16 @@ class OpenAIScraper(EnhancedBaseScraper):
                 continue
             url = f"{self.url}#{slugify_heading(title)}"
             for _, _, block in extract_markdown_tables(body.splitlines()):
-                items.extend(self._extract_from_markdown_table(block, "", "", url))
+                for item in self._extract_from_markdown_table(block, "", "", url):
+                    context = [f"OpenAI deprecations table: {title}."]
+                    if item.announcement_date:
+                        context.append(f"Notice date: {item.announcement_date}.")
+                    context.append(f"Shutdown date: {item.shutdown_date}.")
+                    if item.replacement_models:
+                        replacements = ", ".join(item.replacement_models)
+                        context.append(f"Recommended replacement: {replacements}.")
+                    item.deprecation_context = " ".join(context)
+                    items.append(item)
         return items
 
     def _extract_from_markdown_table(

@@ -136,6 +136,10 @@ Each model has one of three lifecycle states.
     assert nano.announcement_date == "2026-06-11"
     assert nano.replacement_models == ["gpt-6-luna"]
     assert nano.url.endswith("#upcoming-deprecations")
+    assert nano.deprecation_context == (
+        "OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-06-11."
+        " Shutdown date: 2026-12-11. Recommended replacement: gpt-6-luna."
+    )
 
     past = by_model["gpt-4-1106-preview"]
     assert past.shutdown_date == "2026-10-23"
