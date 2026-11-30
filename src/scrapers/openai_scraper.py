@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 
 from ..base_scraper import EnhancedBaseScraper
 from ..markdown_utils import (
+    CODE_SPAN_RE,
     extract_code_spans,
     extract_markdown_tables,
     is_markdown,
@@ -17,6 +18,9 @@ from ..markdown_utils import (
     split_markdown_sections,
 )
 from ..models import DeprecationItem
+
+
+MISSING_REPLACEMENTS = {"", "—", "-", "---", "N/A"}
 
 
 class OpenAIScraper(EnhancedBaseScraper):
@@ -104,20 +108,21 @@ class OpenAIScraper(EnhancedBaseScraper):
                 continue
             url = f"{self.url}#{slugify_heading(title)}"
             for _, _, block in extract_markdown_tables(body.splitlines()):
-                for item in self._extract_from_markdown_table(block, "", "", url):
-                    context = [f"OpenAI deprecations table: {title}."]
-                    if item.announcement_date:
-                        context.append(f"Notice date: {item.announcement_date}.")
-                    context.append(f"Shutdown date: {item.shutdown_date}.")
-                    if item.replacement_models:
-                        replacements = ", ".join(item.replacement_models)
-                        context.append(f"Recommended replacement: {replacements}.")
-                    item.deprecation_context = " ".join(context)
-                    items.append(item)
+                items.extend(
+                    self._extract_from_markdown_table(
+                        block, "", "", url, lifecycle_section=title
+                    )
+                )
         return items
 
     def _extract_from_markdown_table(
-        self, block: list[str], context: str, announcement_date: str, url: str
+        self,
+        block: list[str],
+        context: str,
+        announcement_date: str,
+        url: str,
+        *,
+        lifecycle_section: str | None = None,
     ) -> List[DeprecationItem]:
         """Extract deprecations from a markdown table block."""
         headers, rows = parse_markdown_table(block)
@@ -194,11 +199,28 @@ class OpenAIScraper(EnhancedBaseScraper):
             if not shutdown_date:
                 continue
 
-            replacement_models = None
+            replacement_cell = ""
             if replacement_idx is not None and replacement_idx < len(row):
-                replacement_models = self._parse_markdown_replacements(
-                    row[replacement_idx]
-                )
+                replacement_cell = row[replacement_idx]
+            replacement_models = self._parse_markdown_replacements(replacement_cell)
+
+            row_context = context
+            if lifecycle_section is not None:
+                replacement_models = [
+                    model
+                    for model in replacement_models or []
+                    if re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", model)
+                ] or None
+                parts = [f"OpenAI deprecations table: {lifecycle_section}."]
+                if row_announcement_date:
+                    parts.append(f"Notice date: {row_announcement_date}.")
+                parts.append(f"Shutdown date: {shutdown_date}.")
+                if replacement_cell not in MISSING_REPLACEMENTS:
+                    guidance = CODE_SPAN_RE.sub(r"\1", replacement_cell)
+                    if not guidance.endswith((".", "!", "?")):
+                        guidance += "."
+                    parts.append(f"Recommended replacement: {guidance}")
+                row_context = " ".join(parts)
 
             for model_id in filtered_models:
                 items.append(
@@ -208,7 +230,7 @@ class OpenAIScraper(EnhancedBaseScraper):
                         announcement_date=row_announcement_date,
                         shutdown_date=shutdown_date,
                         replacement_models=replacement_models,
-                        deprecation_context=context,
+                        deprecation_context=row_context,
                         url=url,
                     )
                 )
@@ -240,7 +262,7 @@ class OpenAIScraper(EnhancedBaseScraper):
 
     def _parse_markdown_replacements(self, replacement_cell: str) -> list[str] | None:
         """Parse replacement model IDs from markdown cell text."""
-        if not replacement_cell or replacement_cell.strip() in {"—", "-", "---", "N/A"}:
+        if replacement_cell.strip() in MISSING_REPLACEMENTS:
             return None
 
         code_spans = [
