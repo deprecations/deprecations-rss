@@ -1122,6 +1122,52 @@
       ]
     },
     {
+      "id": "openai-gpt-realtime-2",
+      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
+      "title": "OpenAI: gpt-realtime-2",
+      "content_text": "",
+      "date_published": "2026-12-02T23:58:33.895948+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "gpt-realtime-2",
+        "shutdown_date": "2027-06-01",
+        "deprecation_date": "2026-12-01",
+        "announcement_date": "2026-12-02",
+        "replacement_models": [
+          "gpt-realtime-2.1"
+        ],
+        "first_observed": "2026-12-02",
+        "last_observed": "2026-12-02"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2027"
+      ]
+    },
+    {
+      "id": "openai-gpt-live-1",
+      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
+      "title": "OpenAI: gpt-live-1",
+      "content_text": "",
+      "date_published": "2026-12-02T23:58:33.895967+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "gpt-live-1",
+        "shutdown_date": "2027-06-01",
+        "deprecation_date": "2026-12-01",
+        "announcement_date": "2026-12-02",
+        "replacement_models": [
+          "gpt-live-1.1"
+        ],
+        "first_observed": "2026-12-02",
+        "last_observed": "2026-12-02"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2027"
+      ]
+    },
+    {
       "id": "openai-gpt-image-1-mini",
       "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
       "title": "OpenAI: gpt-image-1-mini",
@@ -4398,6 +4444,29 @@
       ]
     },
     {
+      "id": "google-gemini-4-argon",
+      "url": "https://aistudio.google.com/docs/deprecations#gemini-4-models",
+      "title": "Google: gemini-4-argon",
+      "content_text": "",
+      "date_published": "2026-12-02T23:58:34.282996+00:00",
+      "_deprecation": {
+        "provider": "Google",
+        "model_id": "gemini-4-argon",
+        "shutdown_date": "2026-12-15",
+        "deprecation_date": "2026-12-15",
+        "announcement_date": "2026-12-02",
+        "replacement_models": [
+          "gemini-4-carbon"
+        ],
+        "first_observed": "2026-12-02",
+        "last_observed": "2026-12-02"
+      },
+      "tags": [
+        "Google",
+        "shutdown-2026"
+      ]
+    },
+    {
       "id": "google-gemini-3.1-flash-lite",
       "url": "https://aistudio.google.com/docs/deprecations#gemini-3-models",
       "title": "Google: gemini-3.1-flash-lite",
@@ -4840,7 +4909,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#live-api-preview-models",
       "title": "Google: gemini-2.5-flash-native-audio-preview-12-2025",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.924418+00:00",
+      "date_published": "2026-12-02T23:58:34.283741+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "gemini-2.5-flash-native-audio-preview-12-2025",
@@ -4848,10 +4917,10 @@
         "deprecation_date": "2027-03-31",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-3.8-live"
+          "gemini-4-live"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-02"
       },
       "tags": [
         "Google",
@@ -4863,7 +4932,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#live-api-deprecated-models",
       "title": "Google: gemini-live-2.5-flash-preview",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.924453+00:00",
+      "date_published": "2026-12-02T23:58:34.283765+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "gemini-live-2.5-flash-preview",
@@ -4871,10 +4940,10 @@
         "deprecation_date": "2025-12-09",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-3.8-live"
+          "gemini-4-live"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-02"
       },
       "tags": [
         "Google",
@@ -4886,7 +4955,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#live-api-deprecated-models",
       "title": "Google: gemini-2.0-flash-live-001",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.924476+00:00",
+      "date_published": "2026-12-02T23:58:34.283780+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "gemini-2.0-flash-live-001",
@@ -4894,10 +4963,10 @@
         "deprecation_date": "2025-12-09",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-3.8-live"
+          "gemini-4-live"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-02"
       },
       "tags": [
         "Google",

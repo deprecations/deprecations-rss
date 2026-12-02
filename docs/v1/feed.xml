@@ -4,7 +4,7 @@
     <title>AI Model Deprecations</title>
     <link>https://deprecations.info/</link>
     <description>RSS feed tracking deprecations across major AI providers</description>
-    <lastBuildDate>Tue, 01 Dec 2026 18:47:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:58:34 GMT</lastBuildDate>
     <item>
       <title>OpenAI: gpt-5</title>
       <link>https://platform.openai.com/docs/deprecations#upcoming-deprecations</link>
@@ -676,6 +676,34 @@ Last Observed: 2026-12-01
 OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-10-01. Shutdown date: 2027-04-01. Recommended replacement: gpt-6.2-sol.</description>
       <pubDate>Tue, 01 Dec 2026 18:47:40 GMT</pubDate>
       <guid isPermaLink="false">OpenAI-gpt-5.1-2025-11-13-2027-04-01-e3b0c442</guid>
+    </item>
+    <item>
+      <title>OpenAI: gpt-realtime-2</title>
+      <link>https://platform.openai.com/docs/deprecations#upcoming-deprecations</link>
+      <description>Provider: OpenAI
+Model ID: gpt-realtime-2
+Deprecation Date: 2026-12-01
+Shutdown Date: 2027-06-01
+First Observed: 2026-12-02
+Last Observed: 2026-12-02
+
+OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-12-01. Shutdown date: 2027-06-01. Recommended replacement: gpt-realtime-2.1.</description>
+      <pubDate>Wed, 02 Dec 2026 23:58:33 GMT</pubDate>
+      <guid isPermaLink="false">OpenAI-gpt-realtime-2-2027-06-01-e3b0c442</guid>
+    </item>
+    <item>
+      <title>OpenAI: gpt-live-1</title>
+      <link>https://platform.openai.com/docs/deprecations#upcoming-deprecations</link>
+      <description>Provider: OpenAI
+Model ID: gpt-live-1
+Deprecation Date: 2026-12-01
+Shutdown Date: 2027-06-01
+First Observed: 2026-12-02
+Last Observed: 2026-12-02
+
+OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-12-01. Shutdown date: 2027-06-01. Recommended replacement: gpt-live-1.1.</description>
+      <pubDate>Wed, 02 Dec 2026 23:58:33 GMT</pubDate>
+      <guid isPermaLink="false">OpenAI-gpt-live-1-2027-06-01-e3b0c442</guid>
     </item>
     <item>
       <title>OpenAI: gpt-image-1-mini</title>
@@ -2680,6 +2708,20 @@ Last Observed: 2026-03-26
       <guid isPermaLink="false">Anthropic-claude-instant-1.2-2024-11-06-e3b0c442</guid>
     </item>
     <item>
+      <title>Google: gemini-4-argon</title>
+      <link>https://aistudio.google.com/docs/deprecations#gemini-4-models</link>
+      <description>Provider: Google
+Model ID: gemini-4-argon
+Deprecation Date: 2026-12-15
+Shutdown Date: 2026-12-15
+First Observed: 2026-12-02
+Last Observed: 2026-12-02
+
+Gemini deprecations table: Gemini 4 models. Release date: 2026-10-13. Shutdown date: 2026-12-15. Recommended replacement: gemini-4-carbon.</description>
+      <pubDate>Wed, 02 Dec 2026 23:58:34 GMT</pubDate>
+      <guid isPermaLink="false">Google-gemini-4-argon-2026-12-15-e3b0c442</guid>
+    </item>
+    <item>
       <title>Google: gemini-3.1-flash-lite</title>
       <link>https://aistudio.google.com/docs/deprecations#gemini-3-models</link>
       <description>Provider: Google
@@ -2953,10 +2995,10 @@ Model ID: gemini-2.5-flash-native-audio-preview-12-2025
 Deprecation Date: 2027-03-31
 Shutdown Date: 2027-03-31
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-02
 
-Gemini deprecations table: Live API models: Preview models. Release date: 2025-12-12. Shutdown date: 2027-03-31. Recommended replacement: gemini-3.8-live.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Live API models: Preview models. Release date: 2025-12-12. Shutdown date: 2027-03-31. Recommended replacement: gemini-4-live.</description>
+      <pubDate>Wed, 02 Dec 2026 23:58:34 GMT</pubDate>
       <guid isPermaLink="false">Google-gemini-2.5-flash-native-audio-preview-12-2025-2027-03-31-e3b0c442</guid>
     </item>
     <item>
@@ -2967,10 +3009,10 @@ Model ID: gemini-live-2.5-flash-preview
 Deprecation Date: 2025-12-09
 Shutdown Date: 2025-12-09
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-02
 
-Gemini deprecations table: Live API models: Deprecated models. Release date: 2025-06-17. Shutdown date: 2025-12-09. Recommended replacement: gemini-3.8-live.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Live API models: Deprecated models. Release date: 2025-06-17. Shutdown date: 2025-12-09. Recommended replacement: gemini-4-live.</description>
+      <pubDate>Wed, 02 Dec 2026 23:58:34 GMT</pubDate>
       <guid isPermaLink="false">Google-gemini-live-2.5-flash-preview-2025-12-09-e3b0c442</guid>
     </item>
     <item>
@@ -2981,10 +3023,10 @@ Model ID: gemini-2.0-flash-live-001
 Deprecation Date: 2025-12-09
 Shutdown Date: 2025-12-09
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-02
 
-Gemini deprecations table: Live API models: Deprecated models. Release date: 2025-04-09. Shutdown date: 2025-12-09. Recommended replacement: gemini-3.8-live.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Live API models: Deprecated models. Release date: 2025-04-09. Shutdown date: 2025-12-09. Recommended replacement: gemini-4-live.</description>
+      <pubDate>Wed, 02 Dec 2026 23:58:34 GMT</pubDate>
       <guid isPermaLink="false">Google-gemini-2.0-flash-live-001-2025-12-09-e3b0c442</guid>
     </item>
     <item>

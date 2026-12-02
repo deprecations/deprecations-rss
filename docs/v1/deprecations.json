@@ -774,6 +774,38 @@
   },
   {
     "provider": "OpenAI",
+    "model_id": "gpt-realtime-2",
+    "announcement_date": "2026-12-02",
+    "shutdown_date": "2027-06-01",
+    "deprecation_date": "2026-12-01",
+    "replacement_models": [
+      "gpt-realtime-2.1"
+    ],
+    "deprecation_context": "OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-12-01. Shutdown date: 2027-06-01. Recommended replacement: gpt-realtime-2.1.",
+    "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
+    "content_hash": "42a9bbb23dbafa85",
+    "scraped_at": "2026-12-02T23:58:33.895948+00:00",
+    "first_observed": "2026-12-02",
+    "last_observed": "2026-12-02"
+  },
+  {
+    "provider": "OpenAI",
+    "model_id": "gpt-live-1",
+    "announcement_date": "2026-12-02",
+    "shutdown_date": "2027-06-01",
+    "deprecation_date": "2026-12-01",
+    "replacement_models": [
+      "gpt-live-1.1"
+    ],
+    "deprecation_context": "OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-12-01. Shutdown date: 2027-06-01. Recommended replacement: gpt-live-1.1.",
+    "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
+    "content_hash": "155f457ec5d3d896",
+    "scraped_at": "2026-12-02T23:58:33.895967+00:00",
+    "first_observed": "2026-12-02",
+    "last_observed": "2026-12-02"
+  },
+  {
+    "provider": "OpenAI",
     "model_id": "gpt-image-1-mini",
     "announcement_date": "2026-12-01",
     "shutdown_date": "2026-12-01",
@@ -3049,6 +3081,22 @@
   },
   {
     "provider": "Google",
+    "model_id": "gemini-4-argon",
+    "announcement_date": "2026-12-02",
+    "shutdown_date": "2026-12-15",
+    "deprecation_date": "2026-12-15",
+    "replacement_models": [
+      "gemini-4-carbon"
+    ],
+    "deprecation_context": "Gemini deprecations table: Gemini 4 models. Release date: 2026-10-13. Shutdown date: 2026-12-15. Recommended replacement: gemini-4-carbon.",
+    "url": "https://aistudio.google.com/docs/deprecations#gemini-4-models",
+    "content_hash": "6632eb4d81ce5658",
+    "scraped_at": "2026-12-02T23:58:34.282996+00:00",
+    "first_observed": "2026-12-02",
+    "last_observed": "2026-12-02"
+  },
+  {
+    "provider": "Google",
     "model_id": "gemini-3.1-flash-lite",
     "announcement_date": "2026-11-20",
     "shutdown_date": "2027-05-07",
@@ -3359,14 +3407,14 @@
     "shutdown_date": "2027-03-31",
     "deprecation_date": "2027-03-31",
     "replacement_models": [
-      "gemini-3.8-live"
+      "gemini-4-live"
     ],
-    "deprecation_context": "Gemini deprecations table: Live API models: Preview models. Release date: 2025-12-12. Shutdown date: 2027-03-31. Recommended replacement: gemini-3.8-live.",
+    "deprecation_context": "Gemini deprecations table: Live API models: Preview models. Release date: 2025-12-12. Shutdown date: 2027-03-31. Recommended replacement: gemini-4-live.",
     "url": "https://aistudio.google.com/docs/deprecations#live-api-preview-models",
     "content_hash": "e40d2a32523274de",
-    "scraped_at": "2026-11-20T09:46:24.924418+00:00",
+    "scraped_at": "2026-12-02T23:58:34.283741+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-02"
   },
   {
     "provider": "Google",
@@ -3375,14 +3423,14 @@
     "shutdown_date": "2025-12-09",
     "deprecation_date": "2025-12-09",
     "replacement_models": [
-      "gemini-3.8-live"
+      "gemini-4-live"
     ],
-    "deprecation_context": "Gemini deprecations table: Live API models: Deprecated models. Release date: 2025-06-17. Shutdown date: 2025-12-09. Recommended replacement: gemini-3.8-live.",
+    "deprecation_context": "Gemini deprecations table: Live API models: Deprecated models. Release date: 2025-06-17. Shutdown date: 2025-12-09. Recommended replacement: gemini-4-live.",
     "url": "https://aistudio.google.com/docs/deprecations#live-api-deprecated-models",
     "content_hash": "10a243f5fa902758",
-    "scraped_at": "2026-11-20T09:46:24.924453+00:00",
+    "scraped_at": "2026-12-02T23:58:34.283765+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-02"
   },
   {
     "provider": "Google",
@@ -3391,14 +3439,14 @@
     "shutdown_date": "2025-12-09",
     "deprecation_date": "2025-12-09",
     "replacement_models": [
-      "gemini-3.8-live"
+      "gemini-4-live"
     ],
-    "deprecation_context": "Gemini deprecations table: Live API models: Deprecated models. Release date: 2025-04-09. Shutdown date: 2025-12-09. Recommended replacement: gemini-3.8-live.",
+    "deprecation_context": "Gemini deprecations table: Live API models: Deprecated models. Release date: 2025-04-09. Shutdown date: 2025-12-09. Recommended replacement: gemini-4-live.",
     "url": "https://aistudio.google.com/docs/deprecations#live-api-deprecated-models",
     "content_hash": "1281b430644aa797",
-    "scraped_at": "2026-11-20T09:46:24.924476+00:00",
+    "scraped_at": "2026-12-02T23:58:34.283780+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-02"
   },
   {
     "provider": "Google",
