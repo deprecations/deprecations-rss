@@ -8794,16 +8794,16 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: Cohere-Embed-V5-Fast",
       "content_text": "",
-      "date_published": "2026-11-19T09:58:12.072000+00:00",
+      "date_published": "2026-12-08T12:54:53.540088+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "Cohere-Embed-V5-Fast",
-        "shutdown_date": "2027-01-23",
-        "deprecation_date": "2027-01-23",
+        "shutdown_date": "2027-08-10",
+        "deprecation_date": "2027-08-10",
         "announcement_date": "2026-11-19",
         "replacement_models": null,
         "first_observed": "2026-11-19",
-        "last_observed": "2026-11-19"
+        "last_observed": "2026-12-08"
       },
       "tags": [
         "Azure",
@@ -8815,16 +8815,16 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: Cohere-Embed-V5-Pro",
       "content_text": "",
-      "date_published": "2026-11-19T09:58:12.072030+00:00",
+      "date_published": "2026-12-08T12:54:53.540111+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "Cohere-Embed-V5-Pro",
-        "shutdown_date": "2027-01-23",
-        "deprecation_date": "2027-01-23",
+        "shutdown_date": "2027-08-10",
+        "deprecation_date": "2027-08-10",
         "announcement_date": "2026-11-19",
         "replacement_models": null,
         "first_observed": "2026-11-19",
-        "last_observed": "2026-11-19"
+        "last_observed": "2026-12-08"
       },
       "tags": [
         "Azure",
@@ -8836,20 +8836,20 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: Cohere-parse-v5",
       "content_text": "",
-      "date_published": "2026-08-28T13:55:33.558772+00:00",
+      "date_published": "2026-12-08T12:54:53.540134+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "Cohere-parse-v5",
-        "shutdown_date": "2026-12-15",
-        "deprecation_date": "2026-12-15",
+        "shutdown_date": "2027-01-15",
+        "deprecation_date": "2027-01-15",
         "announcement_date": "2026-08-28",
         "replacement_models": null,
         "first_observed": "2026-08-28",
-        "last_observed": "2026-08-28"
+        "last_observed": "2026-12-08"
       },
       "tags": [
         "Azure",
-        "shutdown-2026"
+        "shutdown-2027"
       ]
     },
     {
@@ -8903,16 +8903,16 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: Cohere-rerank-v5-fast",
       "content_text": "",
-      "date_published": "2026-11-19T09:58:12.072152+00:00",
+      "date_published": "2026-12-08T12:54:53.540208+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "Cohere-rerank-v5-fast",
-        "shutdown_date": "2027-02-12",
-        "deprecation_date": "2027-02-12",
+        "shutdown_date": "2027-08-10",
+        "deprecation_date": "2027-08-10",
         "announcement_date": "2026-11-19",
         "replacement_models": null,
         "first_observed": "2026-11-19",
-        "last_observed": "2026-11-19"
+        "last_observed": "2026-12-08"
       },
       "tags": [
         "Azure",
@@ -8924,16 +8924,16 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: Cohere-rerank-v5-pro",
       "content_text": "",
-      "date_published": "2026-11-19T09:58:12.072181+00:00",
+      "date_published": "2026-12-08T12:54:53.540244+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "Cohere-rerank-v5-pro",
-        "shutdown_date": "2027-02-12",
-        "deprecation_date": "2027-02-12",
+        "shutdown_date": "2027-08-10",
+        "deprecation_date": "2027-08-10",
         "announcement_date": "2026-11-19",
         "replacement_models": null,
         "first_observed": "2026-11-19",
-        "last_observed": "2026-11-19"
+        "last_observed": "2026-12-08"
       },
       "tags": [
         "Azure",
@@ -9080,20 +9080,20 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: DeepSeek-V4-Flash-0731",
       "content_text": "",
-      "date_published": "2026-08-20T02:57:40.630992+00:00",
+      "date_published": "2026-12-08T12:54:53.540465+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "DeepSeek-V4-Flash-0731",
-        "shutdown_date": "2026-12-03",
-        "deprecation_date": "2026-12-03",
+        "shutdown_date": "2027-03-06",
+        "deprecation_date": "2027-03-06",
         "announcement_date": "2026-08-20",
         "replacement_models": null,
         "first_observed": "2026-08-20",
-        "last_observed": "2026-08-20"
+        "last_observed": "2026-12-08"
       },
       "tags": [
         "Azure",
-        "shutdown-2026"
+        "shutdown-2027"
       ]
     },
     {
@@ -9143,20 +9143,20 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: DeepSeek-V4.1-Flash",
       "content_text": "",
-      "date_published": "2026-11-19T09:58:12.072537+00:00",
+      "date_published": "2026-12-08T12:54:53.540535+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "DeepSeek-V4.1-Flash",
-        "shutdown_date": "2026-12-15",
-        "deprecation_date": "2026-12-15",
+        "shutdown_date": "2027-03-06",
+        "deprecation_date": "2027-03-06",
         "announcement_date": "2026-11-19",
         "replacement_models": null,
         "first_observed": "2026-11-19",
-        "last_observed": "2026-11-19"
+        "last_observed": "2026-12-08"
       },
       "tags": [
         "Azure",
-        "shutdown-2026"
+        "shutdown-2027"
       ]
     },
     {

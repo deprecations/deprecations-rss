@@ -4,7 +4,7 @@
     <title>AI Model Deprecations</title>
     <link>https://deprecations.info/</link>
     <description>RSS feed tracking deprecations across major AI providers</description>
-    <lastBuildDate>Wed, 02 Dec 2026 23:58:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:54:53 GMT</lastBuildDate>
     <item>
       <title>OpenAI: gpt-5</title>
       <link>https://platform.openai.com/docs/deprecations#upcoming-deprecations</link>
@@ -5482,42 +5482,42 @@ Black Forest Labs</description>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: Cohere-Embed-V5-Fast
-Deprecation Date: 2027-01-23
-Shutdown Date: 2027-01-23
+Deprecation Date: 2027-08-10
+Shutdown Date: 2027-08-10
 First Observed: 2026-11-19
-Last Observed: 2026-11-19
+Last Observed: 2026-12-08
 
 Cohere</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
-      <guid isPermaLink="false">Azure-Cohere-Embed-V5-Fast-2027-01-23-e3b0c442</guid>
+      <pubDate>Tue, 08 Dec 2026 12:54:53 GMT</pubDate>
+      <guid isPermaLink="false">Azure-Cohere-Embed-V5-Fast-2027-08-10-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: Cohere-Embed-V5-Pro</title>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: Cohere-Embed-V5-Pro
-Deprecation Date: 2027-01-23
-Shutdown Date: 2027-01-23
+Deprecation Date: 2027-08-10
+Shutdown Date: 2027-08-10
 First Observed: 2026-11-19
-Last Observed: 2026-11-19
+Last Observed: 2026-12-08
 
 Cohere</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
-      <guid isPermaLink="false">Azure-Cohere-Embed-V5-Pro-2027-01-23-e3b0c442</guid>
+      <pubDate>Tue, 08 Dec 2026 12:54:53 GMT</pubDate>
+      <guid isPermaLink="false">Azure-Cohere-Embed-V5-Pro-2027-08-10-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: Cohere-parse-v5</title>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: Cohere-parse-v5
-Deprecation Date: 2026-12-15
-Shutdown Date: 2026-12-15
+Deprecation Date: 2027-01-15
+Shutdown Date: 2027-01-15
 First Observed: 2026-08-28
-Last Observed: 2026-08-28
+Last Observed: 2026-12-08
 
 Cohere</description>
-      <pubDate>Fri, 28 Aug 2026 13:55:33 GMT</pubDate>
-      <guid isPermaLink="false">Azure-Cohere-parse-v5-2026-12-15-e3b0c442</guid>
+      <pubDate>Tue, 08 Dec 2026 12:54:53 GMT</pubDate>
+      <guid isPermaLink="false">Azure-Cohere-parse-v5-2027-01-15-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: Cohere-rerank-v4.0-fast</title>
@@ -5552,28 +5552,28 @@ Cohere</description>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: Cohere-rerank-v5-fast
-Deprecation Date: 2027-02-12
-Shutdown Date: 2027-02-12
+Deprecation Date: 2027-08-10
+Shutdown Date: 2027-08-10
 First Observed: 2026-11-19
-Last Observed: 2026-11-19
+Last Observed: 2026-12-08
 
 Cohere</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
-      <guid isPermaLink="false">Azure-Cohere-rerank-v5-fast-2027-02-12-e3b0c442</guid>
+      <pubDate>Tue, 08 Dec 2026 12:54:53 GMT</pubDate>
+      <guid isPermaLink="false">Azure-Cohere-rerank-v5-fast-2027-08-10-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: Cohere-rerank-v5-pro</title>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: Cohere-rerank-v5-pro
-Deprecation Date: 2027-02-12
-Shutdown Date: 2027-02-12
+Deprecation Date: 2027-08-10
+Shutdown Date: 2027-08-10
 First Observed: 2026-11-19
-Last Observed: 2026-11-19
+Last Observed: 2026-12-08
 
 Cohere</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
-      <guid isPermaLink="false">Azure-Cohere-rerank-v5-pro-2027-02-12-e3b0c442</guid>
+      <pubDate>Tue, 08 Dec 2026 12:54:53 GMT</pubDate>
+      <guid isPermaLink="false">Azure-Cohere-rerank-v5-pro-2027-08-10-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: cohere-command-a</title>
@@ -5664,14 +5664,14 @@ DeepSeek</description>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: DeepSeek-V4-Flash-0731
-Deprecation Date: 2026-12-03
-Shutdown Date: 2026-12-03
+Deprecation Date: 2027-03-06
+Shutdown Date: 2027-03-06
 First Observed: 2026-08-20
-Last Observed: 2026-08-20
+Last Observed: 2026-12-08
 
 DeepSeek</description>
-      <pubDate>Thu, 20 Aug 2026 02:57:40 GMT</pubDate>
-      <guid isPermaLink="false">Azure-DeepSeek-V4-Flash-0731-2026-12-03-e3b0c442</guid>
+      <pubDate>Tue, 08 Dec 2026 12:54:53 GMT</pubDate>
+      <guid isPermaLink="false">Azure-DeepSeek-V4-Flash-0731-2027-03-06-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: DeepSeek-V4-Pro</title>
@@ -5706,14 +5706,14 @@ DeepSeek</description>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: DeepSeek-V4.1-Flash
-Deprecation Date: 2026-12-15
-Shutdown Date: 2026-12-15
+Deprecation Date: 2027-03-06
+Shutdown Date: 2027-03-06
 First Observed: 2026-11-19
-Last Observed: 2026-11-19
+Last Observed: 2026-12-08
 
 DeepSeek</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
-      <guid isPermaLink="false">Azure-DeepSeek-V4.1-Flash-2026-12-15-e3b0c442</guid>
+      <pubDate>Tue, 08 Dec 2026 12:54:53 GMT</pubDate>
+      <guid isPermaLink="false">Azure-DeepSeek-V4.1-Flash-2027-03-06-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: DeepSeek-V4.1-Flash-1017</title>
