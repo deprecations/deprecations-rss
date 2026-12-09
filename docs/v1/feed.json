@@ -5210,7 +5210,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#nano-banana-deprecated-models",
       "title": "Google: gemini-3.1-flash-image-preview",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.924926+00:00",
+      "date_published": "2026-12-09T14:24:41.486787+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "gemini-3.1-flash-image-preview",
@@ -5218,10 +5218,10 @@
         "deprecation_date": "2026-06-25",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-nano-banana-2.1"
+          "gemini-nano-banana-3"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-09"
       },
       "tags": [
         "Google",
@@ -5256,7 +5256,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#nano-banana-deprecated-models",
       "title": "Google: gemini-2.5-flash-image-preview",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.924971+00:00",
+      "date_published": "2026-12-09T14:24:41.486883+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "gemini-2.5-flash-image-preview",
@@ -5264,10 +5264,10 @@
         "deprecation_date": "2026-01-15",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-nano-banana-2.1"
+          "gemini-nano-banana-3"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-09"
       },
       "tags": [
         "Google",
@@ -5279,7 +5279,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#nano-banana-deprecated-models",
       "title": "Google: gemini-2.0-flash-preview-image-generation",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.924994+00:00",
+      "date_published": "2026-12-09T14:24:41.486926+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "gemini-2.0-flash-preview-image-generation",
@@ -5287,10 +5287,10 @@
         "deprecation_date": "2025-11-14",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-nano-banana-2.1"
+          "gemini-nano-banana-3"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-09"
       },
       "tags": [
         "Google",
@@ -5302,7 +5302,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
       "title": "Google: imagen-4.0-generate-001",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.925043+00:00",
+      "date_published": "2026-12-09T14:24:41.487011+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "imagen-4.0-generate-001",
@@ -5310,10 +5310,10 @@
         "deprecation_date": "2026-08-17",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-nano-banana-2.1"
+          "gemini-nano-banana-3"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-09"
       },
       "tags": [
         "Google",
@@ -5325,7 +5325,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
       "title": "Google: imagen-4.0-ultra-generate-001",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.925064+00:00",
+      "date_published": "2026-12-09T14:24:41.487054+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "imagen-4.0-ultra-generate-001",
@@ -5333,10 +5333,10 @@
         "deprecation_date": "2026-08-17",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-nano-banana-2.1"
+          "gemini-nano-banana-3"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-09"
       },
       "tags": [
         "Google",
@@ -5348,7 +5348,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
       "title": "Google: imagen-4.0-fast-generate-001",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.925086+00:00",
+      "date_published": "2026-12-09T14:24:41.487097+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "imagen-4.0-fast-generate-001",
@@ -5356,10 +5356,10 @@
         "deprecation_date": "2026-08-17",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-nano-banana-2.1"
+          "gemini-nano-banana-3"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-09"
       },
       "tags": [
         "Google",
@@ -5371,7 +5371,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
       "title": "Google: imagen-4.0-generate-preview-06-06",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.925107+00:00",
+      "date_published": "2026-12-09T14:24:41.487136+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "imagen-4.0-generate-preview-06-06",
@@ -5379,10 +5379,10 @@
         "deprecation_date": "2026-02-17",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-nano-banana-2.1"
+          "gemini-nano-banana-3"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-09"
       },
       "tags": [
         "Google",
@@ -5394,7 +5394,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
       "title": "Google: imagen-4.0-ultra-generate-preview-06-06",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.925129+00:00",
+      "date_published": "2026-12-09T14:24:41.487177+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "imagen-4.0-ultra-generate-preview-06-06",
@@ -5402,10 +5402,10 @@
         "deprecation_date": "2026-02-17",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-nano-banana-2.1"
+          "gemini-nano-banana-3"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-09"
       },
       "tags": [
         "Google",
@@ -5417,7 +5417,7 @@
       "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
       "title": "Google: imagen-3.0-generate-002",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.925151+00:00",
+      "date_published": "2026-12-09T14:24:41.487215+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "imagen-3.0-generate-002",
@@ -5425,10 +5425,10 @@
         "deprecation_date": "2025-11-10",
         "announcement_date": "2026-11-20",
         "replacement_models": [
-          "gemini-nano-banana-2.1"
+          "gemini-nano-banana-3"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-09"
       },
       "tags": [
         "Google",
@@ -5666,6 +5666,27 @@
       ]
     },
     {
+      "id": "google-lyria-realtime-exp",
+      "url": "https://aistudio.google.com/docs/deprecations#lyria-preview-models",
+      "title": "Google: lyria-realtime-exp",
+      "content_text": "",
+      "date_published": "2026-12-09T14:24:41.487951+00:00",
+      "_deprecation": {
+        "provider": "Google",
+        "model_id": "lyria-realtime-exp",
+        "shutdown_date": "2026-12-15",
+        "deprecation_date": "2026-12-15",
+        "announcement_date": "2026-12-09",
+        "replacement_models": null,
+        "first_observed": "2026-12-09",
+        "last_observed": "2026-12-09"
+      },
+      "tags": [
+        "Google",
+        "shutdown-2026"
+      ]
+    },
+    {
       "id": "google-gemini-robotics-er-1.6-preview",
       "url": "https://aistudio.google.com/docs/deprecations#robotics-deprecated-models",
       "title": "Google: gemini-robotics-er-1.6-preview",
@@ -5733,20 +5754,20 @@
       ]
     },
     {
-      "id": "google-vertex-claude-sonnet-4-5",
+      "id": "google-vertex-claude-sonnet-4.5-on-google-cloud",
       "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/deprecations/partner-models#sonnet-4-5",
-      "title": "Google Vertex: claude-sonnet-4-5",
+      "title": "Google Vertex: Claude Sonnet 4.5 on Google Cloud",
       "content_text": "",
-      "date_published": "2026-11-05T09:06:04.347069+00:00",
+      "date_published": "2026-12-09T14:24:42.933348+00:00",
       "_deprecation": {
         "provider": "Google Vertex",
-        "model_id": "claude-sonnet-4-5",
-        "shutdown_date": "2026-11-30",
+        "model_id": "Claude Sonnet 4.5 on Google Cloud",
+        "shutdown_date": "2026-12-08",
         "deprecation_date": "2026-09-29",
-        "announcement_date": "2026-11-05",
+        "announcement_date": "2026-12-09",
         "replacement_models": null,
-        "first_observed": "2026-11-05",
-        "last_observed": "2026-11-05"
+        "first_observed": "2026-12-09",
+        "last_observed": "2026-12-09"
       },
       "tags": [
         "Google Vertex",

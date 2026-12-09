@@ -3617,14 +3617,14 @@
     "shutdown_date": "2026-06-25",
     "deprecation_date": "2026-06-25",
     "replacement_models": [
-      "gemini-nano-banana-2.1"
+      "gemini-nano-banana-3"
     ],
-    "deprecation_context": "Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2026-02-26. Shutdown date: 2026-06-25. Recommended replacement: gemini-nano-banana-2.1.",
+    "deprecation_context": "Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2026-02-26. Shutdown date: 2026-06-25. Recommended replacement: gemini-nano-banana-3.",
     "url": "https://aistudio.google.com/docs/deprecations#nano-banana-deprecated-models",
     "content_hash": "6cc01444b9e468c6",
-    "scraped_at": "2026-11-20T09:46:24.924926+00:00",
+    "scraped_at": "2026-12-09T14:24:41.486787+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-09"
   },
   {
     "provider": "Google",
@@ -3649,14 +3649,14 @@
     "shutdown_date": "2026-01-15",
     "deprecation_date": "2026-01-15",
     "replacement_models": [
-      "gemini-nano-banana-2.1"
+      "gemini-nano-banana-3"
     ],
-    "deprecation_context": "Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2025-05-07. Shutdown date: 2026-01-15. Recommended replacement: gemini-nano-banana-2.1.",
+    "deprecation_context": "Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2025-05-07. Shutdown date: 2026-01-15. Recommended replacement: gemini-nano-banana-3.",
     "url": "https://aistudio.google.com/docs/deprecations#nano-banana-deprecated-models",
     "content_hash": "29ffc4dfeb43b91c",
-    "scraped_at": "2026-11-20T09:46:24.924971+00:00",
+    "scraped_at": "2026-12-09T14:24:41.486883+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-09"
   },
   {
     "provider": "Google",
@@ -3665,14 +3665,14 @@
     "shutdown_date": "2025-11-14",
     "deprecation_date": "2025-11-14",
     "replacement_models": [
-      "gemini-nano-banana-2.1"
+      "gemini-nano-banana-3"
     ],
-    "deprecation_context": "Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2025-05-07. Shutdown date: 2025-11-14. Recommended replacement: gemini-nano-banana-2.1.",
+    "deprecation_context": "Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2025-05-07. Shutdown date: 2025-11-14. Recommended replacement: gemini-nano-banana-3.",
     "url": "https://aistudio.google.com/docs/deprecations#nano-banana-deprecated-models",
     "content_hash": "f94b5ad701ee2c22",
-    "scraped_at": "2026-11-20T09:46:24.924994+00:00",
+    "scraped_at": "2026-12-09T14:24:41.486926+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-09"
   },
   {
     "provider": "Google",
@@ -3681,14 +3681,14 @@
     "shutdown_date": "2026-08-17",
     "deprecation_date": "2026-08-17",
     "replacement_models": [
-      "gemini-nano-banana-2.1"
+      "gemini-nano-banana-3"
     ],
-    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-2.1.",
+    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-3.",
     "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
     "content_hash": "7957b9c9b2faccf2",
-    "scraped_at": "2026-11-20T09:46:24.925043+00:00",
+    "scraped_at": "2026-12-09T14:24:41.487011+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-09"
   },
   {
     "provider": "Google",
@@ -3697,14 +3697,14 @@
     "shutdown_date": "2026-08-17",
     "deprecation_date": "2026-08-17",
     "replacement_models": [
-      "gemini-nano-banana-2.1"
+      "gemini-nano-banana-3"
     ],
-    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-2.1.",
+    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-3.",
     "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
     "content_hash": "4fb562f0ca0bb877",
-    "scraped_at": "2026-11-20T09:46:24.925064+00:00",
+    "scraped_at": "2026-12-09T14:24:41.487054+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-09"
   },
   {
     "provider": "Google",
@@ -3713,14 +3713,14 @@
     "shutdown_date": "2026-08-17",
     "deprecation_date": "2026-08-17",
     "replacement_models": [
-      "gemini-nano-banana-2.1"
+      "gemini-nano-banana-3"
     ],
-    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-2.1.",
+    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-3.",
     "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
     "content_hash": "70e1e1eed82f6b67",
-    "scraped_at": "2026-11-20T09:46:24.925086+00:00",
+    "scraped_at": "2026-12-09T14:24:41.487097+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-09"
   },
   {
     "provider": "Google",
@@ -3729,14 +3729,14 @@
     "shutdown_date": "2026-02-17",
     "deprecation_date": "2026-02-17",
     "replacement_models": [
-      "gemini-nano-banana-2.1"
+      "gemini-nano-banana-3"
     ],
-    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-02-17. Recommended replacement: gemini-nano-banana-2.1.",
+    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-02-17. Recommended replacement: gemini-nano-banana-3.",
     "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
     "content_hash": "971af8046555b5db",
-    "scraped_at": "2026-11-20T09:46:24.925107+00:00",
+    "scraped_at": "2026-12-09T14:24:41.487136+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-09"
   },
   {
     "provider": "Google",
@@ -3745,14 +3745,14 @@
     "shutdown_date": "2026-02-17",
     "deprecation_date": "2026-02-17",
     "replacement_models": [
-      "gemini-nano-banana-2.1"
+      "gemini-nano-banana-3"
     ],
-    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-02-17. Recommended replacement: gemini-nano-banana-2.1.",
+    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-02-17. Recommended replacement: gemini-nano-banana-3.",
     "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
     "content_hash": "daeac3d4e66242e9",
-    "scraped_at": "2026-11-20T09:46:24.925129+00:00",
+    "scraped_at": "2026-12-09T14:24:41.487177+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-09"
   },
   {
     "provider": "Google",
@@ -3761,14 +3761,14 @@
     "shutdown_date": "2025-11-10",
     "deprecation_date": "2025-11-10",
     "replacement_models": [
-      "gemini-nano-banana-2.1"
+      "gemini-nano-banana-3"
     ],
-    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-02-06. Shutdown date: 2025-11-10. Recommended replacement: gemini-nano-banana-2.1.",
+    "deprecation_context": "Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-02-06. Shutdown date: 2025-11-10. Recommended replacement: gemini-nano-banana-3.",
     "url": "https://aistudio.google.com/docs/deprecations#imagen-deprecated-models",
     "content_hash": "7dedfc27c3eccae1",
-    "scraped_at": "2026-11-20T09:46:24.925151+00:00",
+    "scraped_at": "2026-12-09T14:24:41.487215+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-09"
   },
   {
     "provider": "Google",
@@ -3932,6 +3932,20 @@
   },
   {
     "provider": "Google",
+    "model_id": "lyria-realtime-exp",
+    "announcement_date": "2026-12-09",
+    "shutdown_date": "2026-12-15",
+    "deprecation_date": "2026-12-15",
+    "replacement_models": null,
+    "deprecation_context": "Gemini deprecations table: Lyria models: Preview models. Release date: 2025-05-20. Shutdown date: 2026-12-15.",
+    "url": "https://aistudio.google.com/docs/deprecations#lyria-preview-models",
+    "content_hash": "7f22f195ad6eebd7",
+    "scraped_at": "2026-12-09T14:24:41.487951+00:00",
+    "first_observed": "2026-12-09",
+    "last_observed": "2026-12-09"
+  },
+  {
+    "provider": "Google",
     "model_id": "gemini-robotics-er-1.6-preview",
     "announcement_date": "2026-11-20",
     "shutdown_date": "2026-08-31",
@@ -3978,17 +3992,17 @@
   },
   {
     "provider": "Google Vertex",
-    "model_id": "claude-sonnet-4-5",
-    "announcement_date": "2026-11-05",
-    "shutdown_date": "2026-11-30",
+    "model_id": "Claude Sonnet 4.5 on Google Cloud",
+    "announcement_date": "2026-12-09",
+    "shutdown_date": "2026-12-08",
     "deprecation_date": "2026-09-29",
     "replacement_models": null,
-    "deprecation_context": "Anthropic's Claude Sonnet 4.5 on Google Cloud is deprecated as of September 29, 2026 and will\nbe shut down on November 30, 2026 . Anthropic's Claude Sonnet 4.5 on Google Cloud is available\nto existing customers only. Anthropic's Claude Sonnet 4.5 on Google Cloud is Anthropic's Sonnet-class model for powering\nreal-world agents, with capabilities in coding, computer use, cybersecurity, and\nworking with office files like spreadsheets. Try in Agent Studio View model card in Model Garden Model ID claude-sonnet-4-5 Launch stage deprecated Supported inputs & outputs Inputs: Text , Code , Images Outputs: Text Token limits Maximum input tokens: 1M (Preview) 200,000 (GA) Maximum output tokens: 64,000 Capabilities Supported Web search Batch predictions Prompt caching Function calling Extended thinking Count tokens Not supported Usage types Supported Fixed quota Provisioned Throughput Not supported Technical specifications Images Limitation and specifications: See Vision in Anthropic's documentation Documents Limitation and specifications: See PDF support in Anthropic's documentation Knowledge cutoff date July, 2025 Versions claude-sonnet-4-5 Launch stage: Deprecated Release date: September 29, 2025 Supported regions Model availability (Includes fixed quota & Provisioned Throughput) United States us-east5 Europe europe-west1 Asia Pacific asia-southeast1 Global global endpoint ML processing United States Multi-region Europe Multi-region Asia Pacific asia-southeast1 Quota limits us-east5: QPM: 1,500 Input TPM: 1,500,000 uncached and cache write Output TPM: 150,000 Context length: 1,000,000 (beta), 200,000 (GA) europe-west1: QPM: 1,800 Input TPM: 1,800,000 uncached and cache write Output TPM: 180,000 Context length: 1,000,000 (beta), 200,000 (GA) asia-southeast1: QPM: 1,500 Input TPM: 1,500,000 uncached and cache write Output TPM: 150,000 Context length: 1,000,000 (beta), 200,000 (GA) global endpoint: QPM: 1,500 Input TPM: 1,500,000 uncached and cache write Output TPM: 150,000 Context length: 1,000,000 (beta), 200,000 (GA) Pricing See Pricing .",
+    "deprecation_context": "Claude Sonnet 4.5 on Google Cloud ( claude-sonnet-4-5 ) was deprecated as of\nSeptember 29, 2026 and shut down on December 8, 2026 . Claude Sonnet 4.5\nis no longer available. The recommended replacement is Claude Sonnet 4.6 .",
     "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/deprecations/partner-models#sonnet-4-5",
-    "content_hash": "fa6489c1ad75d878",
-    "scraped_at": "2026-11-05T09:06:04.347069+00:00",
-    "first_observed": "2026-11-05",
-    "last_observed": "2026-11-05"
+    "content_hash": "2da6a292a7af9897",
+    "scraped_at": "2026-12-09T14:24:42.933348+00:00",
+    "first_observed": "2026-12-09",
+    "last_observed": "2026-12-09"
   },
   {
     "provider": "Google Vertex",

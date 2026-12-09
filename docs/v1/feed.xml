@@ -4,7 +4,7 @@
     <title>AI Model Deprecations</title>
     <link>https://deprecations.info/</link>
     <description>RSS feed tracking deprecations across major AI providers</description>
-    <lastBuildDate>Tue, 08 Dec 2026 12:54:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:24:42 GMT</lastBuildDate>
     <item>
       <title>OpenAI: gpt-5</title>
       <link>https://platform.openai.com/docs/deprecations#upcoming-deprecations</link>
@@ -3177,10 +3177,10 @@ Model ID: gemini-3.1-flash-image-preview
 Deprecation Date: 2026-06-25
 Shutdown Date: 2026-06-25
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-09
 
-Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2026-02-26. Shutdown date: 2026-06-25. Recommended replacement: gemini-nano-banana-2.1.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2026-02-26. Shutdown date: 2026-06-25. Recommended replacement: gemini-nano-banana-3.</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:41 GMT</pubDate>
       <guid isPermaLink="false">Google-gemini-3.1-flash-image-preview-2026-06-25-e3b0c442</guid>
     </item>
     <item>
@@ -3205,10 +3205,10 @@ Model ID: gemini-2.5-flash-image-preview
 Deprecation Date: 2026-01-15
 Shutdown Date: 2026-01-15
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-09
 
-Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2025-05-07. Shutdown date: 2026-01-15. Recommended replacement: gemini-nano-banana-2.1.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2025-05-07. Shutdown date: 2026-01-15. Recommended replacement: gemini-nano-banana-3.</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:41 GMT</pubDate>
       <guid isPermaLink="false">Google-gemini-2.5-flash-image-preview-2026-01-15-e3b0c442</guid>
     </item>
     <item>
@@ -3219,10 +3219,10 @@ Model ID: gemini-2.0-flash-preview-image-generation
 Deprecation Date: 2025-11-14
 Shutdown Date: 2025-11-14
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-09
 
-Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2025-05-07. Shutdown date: 2025-11-14. Recommended replacement: gemini-nano-banana-2.1.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Nano Banana models: Deprecated models. Release date: 2025-05-07. Shutdown date: 2025-11-14. Recommended replacement: gemini-nano-banana-3.</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:41 GMT</pubDate>
       <guid isPermaLink="false">Google-gemini-2.0-flash-preview-image-generation-2025-11-14-e3b0c442</guid>
     </item>
     <item>
@@ -3233,10 +3233,10 @@ Model ID: imagen-4.0-generate-001
 Deprecation Date: 2026-08-17
 Shutdown Date: 2026-08-17
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-09
 
-Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-2.1.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-3.</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:41 GMT</pubDate>
       <guid isPermaLink="false">Google-imagen-4.0-generate-001-2026-08-17-e3b0c442</guid>
     </item>
     <item>
@@ -3247,10 +3247,10 @@ Model ID: imagen-4.0-ultra-generate-001
 Deprecation Date: 2026-08-17
 Shutdown Date: 2026-08-17
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-09
 
-Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-2.1.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-3.</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:41 GMT</pubDate>
       <guid isPermaLink="false">Google-imagen-4.0-ultra-generate-001-2026-08-17-e3b0c442</guid>
     </item>
     <item>
@@ -3261,10 +3261,10 @@ Model ID: imagen-4.0-fast-generate-001
 Deprecation Date: 2026-08-17
 Shutdown Date: 2026-08-17
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-09
 
-Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-2.1.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-08-17. Recommended replacement: gemini-nano-banana-3.</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:41 GMT</pubDate>
       <guid isPermaLink="false">Google-imagen-4.0-fast-generate-001-2026-08-17-e3b0c442</guid>
     </item>
     <item>
@@ -3275,10 +3275,10 @@ Model ID: imagen-4.0-generate-preview-06-06
 Deprecation Date: 2026-02-17
 Shutdown Date: 2026-02-17
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-09
 
-Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-02-17. Recommended replacement: gemini-nano-banana-2.1.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-02-17. Recommended replacement: gemini-nano-banana-3.</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:41 GMT</pubDate>
       <guid isPermaLink="false">Google-imagen-4.0-generate-preview-06-06-2026-02-17-e3b0c442</guid>
     </item>
     <item>
@@ -3289,10 +3289,10 @@ Model ID: imagen-4.0-ultra-generate-preview-06-06
 Deprecation Date: 2026-02-17
 Shutdown Date: 2026-02-17
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-09
 
-Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-02-17. Recommended replacement: gemini-nano-banana-2.1.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-06-24. Shutdown date: 2026-02-17. Recommended replacement: gemini-nano-banana-3.</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:41 GMT</pubDate>
       <guid isPermaLink="false">Google-imagen-4.0-ultra-generate-preview-06-06-2026-02-17-e3b0c442</guid>
     </item>
     <item>
@@ -3303,10 +3303,10 @@ Model ID: imagen-3.0-generate-002
 Deprecation Date: 2025-11-10
 Shutdown Date: 2025-11-10
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-09
 
-Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-02-06. Shutdown date: 2025-11-10. Recommended replacement: gemini-nano-banana-2.1.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
+Gemini deprecations table: Imagen models: Deprecated models. Release date: 2025-02-06. Shutdown date: 2025-11-10. Recommended replacement: gemini-nano-banana-3.</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:41 GMT</pubDate>
       <guid isPermaLink="false">Google-imagen-3.0-generate-002-2025-11-10-e3b0c442</guid>
     </item>
     <item>
@@ -3450,6 +3450,20 @@ Gemini deprecations table: Gemini Omni Flash models: Deprecated models. Release 
       <guid isPermaLink="false">Google-gemini-omni-flash-preview-2026-10-22-e3b0c442</guid>
     </item>
     <item>
+      <title>Google: lyria-realtime-exp</title>
+      <link>https://aistudio.google.com/docs/deprecations#lyria-preview-models</link>
+      <description>Provider: Google
+Model ID: lyria-realtime-exp
+Deprecation Date: 2026-12-15
+Shutdown Date: 2026-12-15
+First Observed: 2026-12-09
+Last Observed: 2026-12-09
+
+Gemini deprecations table: Lyria models: Preview models. Release date: 2025-05-20. Shutdown date: 2026-12-15.</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:41 GMT</pubDate>
+      <guid isPermaLink="false">Google-lyria-realtime-exp-2026-12-15-e3b0c442</guid>
+    </item>
+    <item>
       <title>Google: gemini-robotics-er-1.6-preview</title>
       <link>https://aistudio.google.com/docs/deprecations#robotics-deprecated-models</link>
       <description>Provider: Google
@@ -3494,22 +3508,20 @@ enterprise workflows. Try in Agent Studio View model card in Model Garden Model 
       <guid isPermaLink="false">Google_Vertex-claude-opus-4-5-2027-01-22-e3b0c442</guid>
     </item>
     <item>
-      <title>Google Vertex: claude-sonnet-4-5</title>
+      <title>Google Vertex: Claude Sonnet 4.5 on Google Cloud</title>
       <link>https://docs.cloud.google.com/vertex-ai/generative-ai/docs/deprecations/partner-models#sonnet-4-5</link>
       <description>Provider: Google Vertex
-Model ID: claude-sonnet-4-5
+Model ID: Claude Sonnet 4.5 on Google Cloud
 Deprecation Date: 2026-09-29
-Shutdown Date: 2026-11-30
-First Observed: 2026-11-05
-Last Observed: 2026-11-05
+Shutdown Date: 2026-12-08
+First Observed: 2026-12-09
+Last Observed: 2026-12-09
 
-Anthropic's Claude Sonnet 4.5 on Google Cloud is deprecated as of September 29, 2026 and will
-be shut down on November 30, 2026 . Anthropic's Claude Sonnet 4.5 on Google Cloud is available
-to existing customers only. Anthropic's Claude Sonnet 4.5 on Google Cloud is Anthropic's Sonnet-class model for powering
-real-world agents, with capabilities in coding, computer use, cybersecurity, and
-working with office files like spreadsheets. Try in Agent Studio View model card in Model Garden Model ID cla...</description>
-      <pubDate>Thu, 05 Nov 2026 09:06:04 GMT</pubDate>
-      <guid isPermaLink="false">Google_Vertex-claude-sonnet-4-5-2026-11-30-e3b0c442</guid>
+Claude Sonnet 4.5 on Google Cloud ( claude-sonnet-4-5 ) was deprecated as of
+September 29, 2026 and shut down on December 8, 2026 . Claude Sonnet 4.5
+is no longer available. The recommended replacement is Claude Sonnet 4.6 .</description>
+      <pubDate>Wed, 09 Dec 2026 14:24:42 GMT</pubDate>
+      <guid isPermaLink="false">Google_Vertex-Claude_Sonnet_4.5_on_Google_Cloud-2026-12-08-e3b0c442</guid>
     </item>
     <item>
       <title>Google Vertex: claude-3-haiku</title>
