@@ -7406,16 +7406,19 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-4o-mini-transcribe",
       "content_text": "",
-      "date_published": "2026-11-19T09:58:12.069864+00:00",
+      "date_published": "2026-12-10T16:30:02.473269+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-4o-mini-transcribe",
         "shutdown_date": "2027-01-20",
         "deprecation_date": "2027-01-20",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-live-transcribe",
+          "gpt-transcribe"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-11-19"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
@@ -7448,16 +7451,19 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-4o-transcribe",
       "content_text": "",
-      "date_published": "2026-11-19T09:58:12.069998+00:00",
+      "date_published": "2026-12-10T16:30:02.473478+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-4o-transcribe",
         "shutdown_date": "2027-02-26",
         "deprecation_date": "2027-02-26",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-transcribe",
+          "gpt-live-transcribe"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-11-19"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
@@ -8015,16 +8021,18 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-audio",
       "content_text": "",
-      "date_published": "2026-07-31T05:37:13.530699+00:00",
+      "date_published": "2026-12-10T16:30:02.474355+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-audio",
         "shutdown_date": "2027-03-02",
         "deprecation_date": "2027-03-02",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-audio-1.5"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-07-31"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
@@ -8057,16 +8065,18 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-audio-mini",
       "content_text": "",
-      "date_published": "2026-07-31T05:37:13.530772+00:00",
+      "date_published": "2026-12-10T16:30:02.474427+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-audio-mini",
         "shutdown_date": "2027-04-06",
         "deprecation_date": "2027-04-06",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-audio-1.5"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-07-31"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
@@ -8225,16 +8235,18 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-live-1",
       "content_text": "",
-      "date_published": "2026-11-19T09:58:12.071036+00:00",
+      "date_published": "2026-12-10T16:30:02.474835+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-live-1",
         "shutdown_date": "2027-09-10",
         "deprecation_date": "2027-09-10",
         "announcement_date": "2026-11-19",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-live-1.1"
+        ],
         "first_observed": "2026-11-19",
-        "last_observed": "2026-11-19"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
@@ -8267,16 +8279,18 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-realtime",
       "content_text": "",
-      "date_published": "2026-07-31T05:37:13.531255+00:00",
+      "date_published": "2026-12-10T16:30:02.474904+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-realtime",
         "shutdown_date": "2027-03-02",
         "deprecation_date": "2027-03-02",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-realtime-2.1"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-07-31"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
@@ -8288,16 +8302,18 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-realtime-1.5",
       "content_text": "",
-      "date_published": "2026-07-31T05:37:13.531291+00:00",
+      "date_published": "2026-12-10T16:30:02.474940+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-realtime-1.5",
         "shutdown_date": "2027-08-24",
         "deprecation_date": "2027-08-24",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-realtime-2.1"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-07-31"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
@@ -8374,16 +8390,18 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-realtime-mini",
       "content_text": "",
-      "date_published": "2026-11-19T09:58:12.071224+00:00",
+      "date_published": "2026-12-10T16:30:02.475082+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-realtime-mini",
         "shutdown_date": "2027-04-06",
         "deprecation_date": "2027-04-06",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-realtime-2.1-mini"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-11-19"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
@@ -8668,20 +8686,20 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: tts",
       "content_text": "",
-      "date_published": "2026-05-01T21:39:32.797034+00:00",
+      "date_published": "2026-12-10T16:30:02.475659+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "tts",
-        "shutdown_date": "2026-12-15",
-        "deprecation_date": "2026-12-15",
+        "shutdown_date": "2027-01-20",
+        "deprecation_date": "2027-01-20",
         "announcement_date": "2026-04-25",
         "replacement_models": null,
         "first_observed": "2026-04-25",
-        "last_observed": "2026-05-01"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
-        "shutdown-2026"
+        "shutdown-2027"
       ]
     },
     {
@@ -8689,20 +8707,20 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: tts-hd",
       "content_text": "",
-      "date_published": "2026-05-01T21:39:32.797099+00:00",
+      "date_published": "2026-12-10T16:30:02.475703+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "tts-hd",
-        "shutdown_date": "2026-12-15",
-        "deprecation_date": "2026-12-15",
+        "shutdown_date": "2027-01-20",
+        "deprecation_date": "2027-01-20",
         "announcement_date": "2026-04-25",
         "replacement_models": null,
         "first_observed": "2026-04-25",
-        "last_observed": "2026-05-01"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
-        "shutdown-2026"
+        "shutdown-2027"
       ]
     },
     {
@@ -8710,20 +8728,22 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: whisper",
       "content_text": "",
-      "date_published": "2026-05-01T21:39:32.797163+00:00",
+      "date_published": "2026-12-10T16:30:02.475751+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "whisper",
-        "shutdown_date": "2026-12-15",
-        "deprecation_date": "2026-12-15",
+        "shutdown_date": "2027-02-26",
+        "deprecation_date": "2027-02-26",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-live-transcribe"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-05-01"
+        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
-        "shutdown-2026"
+        "shutdown-2027"
       ]
     },
     {
@@ -10438,48 +10458,6 @@
       "_deprecation": {
         "provider": "Fireworks AI",
         "model_id": "accounts/fireworks/models/gpt-oss-120b",
-        "shutdown_date": "2026-11-07",
-        "deprecation_date": "2026-10-19",
-        "announcement_date": "2026-11-28",
-        "replacement_models": null,
-        "first_observed": "2026-11-28",
-        "last_observed": "2026-11-28"
-      },
-      "tags": [
-        "Fireworks AI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "fireworks-ai-accounts/fireworks/models/nemotron-3-ultra-nvfp4",
-      "url": "https://docs.fireworks.ai/updates/changelog",
-      "title": "Fireworks AI: accounts/fireworks/models/nemotron-3-ultra-nvfp4",
-      "content_text": "",
-      "date_published": "2026-11-28T09:53:50.040377+00:00",
-      "_deprecation": {
-        "provider": "Fireworks AI",
-        "model_id": "accounts/fireworks/models/nemotron-3-ultra-nvfp4",
-        "shutdown_date": "2026-11-07",
-        "deprecation_date": "2026-10-19",
-        "announcement_date": "2026-11-28",
-        "replacement_models": null,
-        "first_observed": "2026-11-28",
-        "last_observed": "2026-11-28"
-      },
-      "tags": [
-        "Fireworks AI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "fireworks-ai-accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
-      "url": "https://docs.fireworks.ai/updates/changelog",
-      "title": "Fireworks AI: accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
-      "content_text": "",
-      "date_published": "2026-11-28T09:53:50.040395+00:00",
-      "_deprecation": {
-        "provider": "Fireworks AI",
-        "model_id": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
         "shutdown_date": "2026-11-07",
         "deprecation_date": "2026-10-19",
         "announcement_date": "2026-11-28",

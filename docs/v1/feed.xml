@@ -4,7 +4,7 @@
     <title>AI Model Deprecations</title>
     <link>https://deprecations.info/</link>
     <description>RSS feed tracking deprecations across major AI providers</description>
-    <lastBuildDate>Wed, 09 Dec 2026 14:24:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:30:02 GMT</lastBuildDate>
     <item>
       <title>OpenAI: gpt-5</title>
       <link>https://platform.openai.com/docs/deprecations#upcoming-deprecations</link>
@@ -4559,10 +4559,10 @@ Model ID: gpt-4o-mini-transcribe
 Deprecation Date: 2027-01-20
 Shutdown Date: 2027-01-20
 First Observed: 2026-04-25
-Last Observed: 2026-11-19
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-4o-mini-transcribe-2027-01-20-e3b0c442</guid>
     </item>
     <item>
@@ -4587,10 +4587,10 @@ Model ID: gpt-4o-transcribe
 Deprecation Date: 2027-02-26
 Shutdown Date: 2027-02-26
 First Observed: 2026-04-25
-Last Observed: 2026-11-19
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-4o-transcribe-2027-02-26-e3b0c442</guid>
     </item>
     <item>
@@ -4965,10 +4965,10 @@ Model ID: gpt-audio
 Deprecation Date: 2027-03-02
 Shutdown Date: 2027-03-02
 First Observed: 2026-04-25
-Last Observed: 2026-07-31
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Fri, 31 Jul 2026 05:37:13 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-audio-2027-03-02-e3b0c442</guid>
     </item>
     <item>
@@ -4993,10 +4993,10 @@ Model ID: gpt-audio-mini
 Deprecation Date: 2027-04-06
 Shutdown Date: 2027-04-06
 First Observed: 2026-04-25
-Last Observed: 2026-07-31
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Fri, 31 Jul 2026 05:37:13 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-audio-mini-2027-04-06-e3b0c442</guid>
     </item>
     <item>
@@ -5105,10 +5105,10 @@ Model ID: gpt-live-1
 Deprecation Date: 2027-09-10
 Shutdown Date: 2027-09-10
 First Observed: 2026-11-19
-Last Observed: 2026-11-19
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-live-1-2027-09-10-e3b0c442</guid>
     </item>
     <item>
@@ -5133,10 +5133,10 @@ Model ID: gpt-realtime
 Deprecation Date: 2027-03-02
 Shutdown Date: 2027-03-02
 First Observed: 2026-04-25
-Last Observed: 2026-07-31
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Fri, 31 Jul 2026 05:37:13 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-realtime-2027-03-02-e3b0c442</guid>
     </item>
     <item>
@@ -5147,10 +5147,10 @@ Model ID: gpt-realtime-1.5
 Deprecation Date: 2027-08-24
 Shutdown Date: 2027-08-24
 First Observed: 2026-04-25
-Last Observed: 2026-07-31
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Fri, 31 Jul 2026 05:37:13 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-realtime-1.5-2027-08-24-e3b0c442</guid>
     </item>
     <item>
@@ -5203,10 +5203,10 @@ Model ID: gpt-realtime-mini
 Deprecation Date: 2027-04-06
 Shutdown Date: 2027-04-06
 First Observed: 2026-04-25
-Last Observed: 2026-11-19
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-realtime-mini-2027-04-06-e3b0c442</guid>
     </item>
     <item>
@@ -5396,42 +5396,42 @@ Azure OpenAI</description>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: tts
-Deprecation Date: 2026-12-15
-Shutdown Date: 2026-12-15
+Deprecation Date: 2027-01-20
+Shutdown Date: 2027-01-20
 First Observed: 2026-04-25
-Last Observed: 2026-05-01
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Fri, 01 May 2026 21:39:32 GMT</pubDate>
-      <guid isPermaLink="false">Azure-tts-2026-12-15-e3b0c442</guid>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
+      <guid isPermaLink="false">Azure-tts-2027-01-20-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: tts-hd</title>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: tts-hd
-Deprecation Date: 2026-12-15
-Shutdown Date: 2026-12-15
+Deprecation Date: 2027-01-20
+Shutdown Date: 2027-01-20
 First Observed: 2026-04-25
-Last Observed: 2026-05-01
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Fri, 01 May 2026 21:39:32 GMT</pubDate>
-      <guid isPermaLink="false">Azure-tts-hd-2026-12-15-e3b0c442</guid>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
+      <guid isPermaLink="false">Azure-tts-hd-2027-01-20-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: whisper</title>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: whisper
-Deprecation Date: 2026-12-15
-Shutdown Date: 2026-12-15
+Deprecation Date: 2027-02-26
+Shutdown Date: 2027-02-26
 First Observed: 2026-04-25
-Last Observed: 2026-05-01
+Last Observed: 2026-12-10
 
 Azure OpenAI</description>
-      <pubDate>Fri, 01 May 2026 21:39:32 GMT</pubDate>
-      <guid isPermaLink="false">Azure-whisper-2026-12-15-e3b0c442</guid>
+      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
+      <guid isPermaLink="false">Azure-whisper-2027-02-26-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: FLUX-1.1-pro</title>
@@ -6556,42 +6556,6 @@ Several Serverless models will be decommissioned on November 7, 2026 to better s
 GPT OSS 120B — move to a dedicated deployment of GPT OSS 120B</description>
       <pubDate>Sat, 28 Nov 2026 09:53:50 GMT</pubDate>
       <guid isPermaLink="false">Fireworks_AI-accounts/fireworks/models/gpt-oss-120b-2026-11-07-e3b0c442</guid>
-    </item>
-    <item>
-      <title>Fireworks AI: accounts/fireworks/models/nemotron-3-ultra-nvfp4</title>
-      <link>https://docs.fireworks.ai/updates/changelog</link>
-      <description>Provider: Fireworks AI
-Model ID: accounts/fireworks/models/nemotron-3-ultra-nvfp4
-Deprecation Date: 2026-10-19
-Shutdown Date: 2026-11-07
-First Observed: 2026-11-28
-Last Observed: 2026-11-28
-
-Upcoming Serverless deprecation: GPT OSS 120B, Inkling, Nemotron, and US endpoints for MiniMax M3 and GLM 5.3 Flash
-
-Several Serverless models will be decommissioned on November 7, 2026 to better serve newer, higher-performance replacements. This applies only to serverless inference. Dedicated deployments and Reserved Throughput are unaffected.
-
-NVIDIA Nemotron 3 Ultra — move to a dedicated deployment of Nemotron Super VL</description>
-      <pubDate>Sat, 28 Nov 2026 09:53:50 GMT</pubDate>
-      <guid isPermaLink="false">Fireworks_AI-accounts/fireworks/models/nemotron-3-ultra-nvfp4-2026-11-07-e3b0c442</guid>
-    </item>
-    <item>
-      <title>Fireworks AI: accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b</title>
-      <link>https://docs.fireworks.ai/updates/changelog</link>
-      <description>Provider: Fireworks AI
-Model ID: accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b
-Deprecation Date: 2026-10-19
-Shutdown Date: 2026-11-07
-First Observed: 2026-11-28
-Last Observed: 2026-11-28
-
-Upcoming Serverless deprecation: GPT OSS 120B, Inkling, Nemotron, and US endpoints for MiniMax M3 and GLM 5.3 Flash
-
-Several Serverless models will be decommissioned on November 7, 2026 to better serve newer, higher-performance replacements. This applies only to serverless inference. Dedicated deployments and Reserved Throughput are unaffected.
-
-NVIDIA Nemotron 3.5 Lightning 30B A3B — move to a dedicated deployment of Nemotron Super VL</description>
-      <pubDate>Sat, 28 Nov 2026 09:53:50 GMT</pubDate>
-      <guid isPermaLink="false">Fireworks_AI-accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b-2026-11-07-e3b0c442</guid>
     </item>
     <item>
       <title>Fireworks AI: accounts/fireworks/models/deepseek-v4-pro-0813</title>
