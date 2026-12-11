@@ -879,12 +879,12 @@
     "shutdown_date": "2026-11-30",
     "deprecation_date": "2026-06-03",
     "replacement_models": null,
-    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Promptfoo](https://developers.openai.com/api/docs/guides/evals). [Fine-tuning](#update-to-openais-self-serve-fine-tuning).",
+    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Promptfoo](https://developers.openai.com/api/docs/guides/evals.md). [Fine-tuning](#update-to-openais-self-serve-fine-tuning).",
     "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
     "content_hash": "9ef3dbb9fd23f62b",
-    "scraped_at": "2026-12-01T18:47:40.155479+00:00",
+    "scraped_at": "2026-12-11T17:44:59.632735+00:00",
     "first_observed": "2026-12-01",
-    "last_observed": "2026-12-01"
+    "last_observed": "2026-12-11"
   },
   {
     "provider": "OpenAI",
@@ -893,12 +893,12 @@
     "shutdown_date": "2026-11-30",
     "deprecation_date": "2026-06-03",
     "replacement_models": null,
-    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Promptfoo](https://developers.openai.com/api/docs/guides/evals). [Fine-tuning](#update-to-openais-self-serve-fine-tuning).",
+    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Promptfoo](https://developers.openai.com/api/docs/guides/evals.md). [Fine-tuning](#update-to-openais-self-serve-fine-tuning).",
     "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
     "content_hash": "7a2c06e13e8c23e2",
-    "scraped_at": "2026-12-01T18:47:40.155483+00:00",
+    "scraped_at": "2026-12-11T17:44:59.632737+00:00",
     "first_observed": "2026-12-01",
-    "last_observed": "2026-12-01"
+    "last_observed": "2026-12-11"
   },
   {
     "provider": "OpenAI",
@@ -907,12 +907,12 @@
     "shutdown_date": "2026-11-30",
     "deprecation_date": "2026-06-03",
     "replacement_models": null,
-    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Agents SDK or ChatGPT Workspace Agents](https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder).",
+    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Agents SDK or ChatGPT Workspace Agents](https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder.md).",
     "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
     "content_hash": "ddad2930c03980f9",
-    "scraped_at": "2026-12-01T18:47:40.155515+00:00",
+    "scraped_at": "2026-12-11T17:44:59.632766+00:00",
     "first_observed": "2026-12-01",
-    "last_observed": "2026-12-01"
+    "last_observed": "2026-12-11"
   },
   {
     "provider": "OpenAI",
@@ -1758,12 +1758,12 @@
     "shutdown_date": "2026-05-12",
     "deprecation_date": "2025-11-14",
     "replacement_models": null,
-    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2025-11-14. Shutdown date: 2026-05-12. Recommended replacement: [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation).",
+    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2025-11-14. Shutdown date: 2026-05-12. Recommended replacement: [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation.md).",
     "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
     "content_hash": "6cf7d40a9222a0a8",
-    "scraped_at": "2026-12-01T18:47:40.156644+00:00",
+    "scraped_at": "2026-12-11T17:44:59.633698+00:00",
     "first_observed": "2026-12-01",
-    "last_observed": "2026-12-01"
+    "last_observed": "2026-12-11"
   },
   {
     "provider": "OpenAI",
@@ -1772,12 +1772,12 @@
     "shutdown_date": "2026-05-12",
     "deprecation_date": "2025-11-14",
     "replacement_models": null,
-    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2025-11-14. Shutdown date: 2026-05-12. Recommended replacement: [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation).",
+    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2025-11-14. Shutdown date: 2026-05-12. Recommended replacement: [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation.md).",
     "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
     "content_hash": "e0dec0f006d9c0d9",
-    "scraped_at": "2026-12-01T18:47:40.156670+00:00",
+    "scraped_at": "2026-12-11T17:44:59.633719+00:00",
     "first_observed": "2026-12-01",
-    "last_observed": "2026-12-01"
+    "last_observed": "2026-12-11"
   },
   {
     "provider": "OpenAI",
@@ -3902,17 +3902,17 @@
     "provider": "Google",
     "model_id": "gemini-omni-1.1-flash",
     "announcement_date": "2026-11-20",
-    "shutdown_date": "2026-12-03",
-    "deprecation_date": "2026-12-03",
+    "shutdown_date": "2026-12-10",
+    "deprecation_date": "2026-12-10",
     "replacement_models": [
       "gemini-omni-1.2-flash"
     ],
-    "deprecation_context": "Gemini deprecations table: Gemini Omni Flash models. Release date: 2026-08-27. Shutdown date: 2026-12-03. Recommended replacement: gemini-omni-1.2-flash.",
-    "url": "https://aistudio.google.com/docs/deprecations#gemini-omni-flash-models",
-    "content_hash": "623da64f661d6365",
-    "scraped_at": "2026-11-20T09:46:24.925496+00:00",
+    "deprecation_context": "Gemini deprecations table: Gemini Omni Flash models: Deprecated models. Release date: 2026-08-27. Shutdown date: 2026-12-10. Recommended replacement: gemini-omni-1.2-flash.",
+    "url": "https://aistudio.google.com/docs/deprecations#gemini-omni-flash-deprecated-models",
+    "content_hash": "4ab5016037426d38",
+    "scraped_at": "2026-12-11T17:45:00.117728+00:00",
     "first_observed": "2026-11-20",
-    "last_observed": "2026-11-20"
+    "last_observed": "2026-12-11"
   },
   {
     "provider": "Google",

@@ -4,7 +4,7 @@
     <title>AI Model Deprecations</title>
     <link>https://deprecations.info/</link>
     <description>RSS feed tracking deprecations across major AI providers</description>
-    <lastBuildDate>Thu, 10 Dec 2026 16:30:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:45:00 GMT</lastBuildDate>
     <item>
       <title>OpenAI: gpt-5</title>
       <link>https://platform.openai.com/docs/deprecations#upcoming-deprecations</link>
@@ -769,10 +769,10 @@ Model ID: dashboard, Datasets, prompt optimizer,
 Deprecation Date: 2026-06-03
 Shutdown Date: 2026-11-30
 First Observed: 2026-12-01
-Last Observed: 2026-12-01
+Last Observed: 2026-12-11
 
-OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Promptfoo](https://developers.openai.com/api/docs/guides/evals). [Fine-tuning](#update-to-openais-self-serve-fine-tuning).</description>
-      <pubDate>Tue, 01 Dec 2026 18:47:40 GMT</pubDate>
+OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Promptfoo](https://developers.openai.com/api/docs/guides/evals.md). [Fine-tuning](#update-to-openais-self-serve-fine-tuning).</description>
+      <pubDate>Fri, 11 Dec 2026 17:44:59 GMT</pubDate>
       <guid isPermaLink="false">OpenAI-dashboard,_Datasets,_prompt_optimizer,-2026-11-30-e3b0c442</guid>
     </item>
     <item>
@@ -783,10 +783,10 @@ Model ID: graders for eval workflows
 Deprecation Date: 2026-06-03
 Shutdown Date: 2026-11-30
 First Observed: 2026-12-01
-Last Observed: 2026-12-01
+Last Observed: 2026-12-11
 
-OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Promptfoo](https://developers.openai.com/api/docs/guides/evals). [Fine-tuning](#update-to-openais-self-serve-fine-tuning).</description>
-      <pubDate>Tue, 01 Dec 2026 18:47:40 GMT</pubDate>
+OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Promptfoo](https://developers.openai.com/api/docs/guides/evals.md). [Fine-tuning](#update-to-openais-self-serve-fine-tuning).</description>
+      <pubDate>Fri, 11 Dec 2026 17:44:59 GMT</pubDate>
       <guid isPermaLink="false">OpenAI-graders_for_eval_workflows-2026-11-30-e3b0c442</guid>
     </item>
     <item>
@@ -797,10 +797,10 @@ Model ID: Agent Builder
 Deprecation Date: 2026-06-03
 Shutdown Date: 2026-11-30
 First Observed: 2026-12-01
-Last Observed: 2026-12-01
+Last Observed: 2026-12-11
 
-OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Agents SDK or ChatGPT Workspace Agents](https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder).</description>
-      <pubDate>Tue, 01 Dec 2026 18:47:40 GMT</pubDate>
+OpenAI deprecations table: Past deprecations. Notice date: 2026-06-03. Shutdown date: 2026-11-30. Recommended replacement: [Agents SDK or ChatGPT Workspace Agents](https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder.md).</description>
+      <pubDate>Fri, 11 Dec 2026 17:44:59 GMT</pubDate>
       <guid isPermaLink="false">OpenAI-Agent_Builder-2026-11-30-e3b0c442</guid>
     </item>
     <item>
@@ -1553,10 +1553,10 @@ Model ID: dall-e-2
 Deprecation Date: 2025-11-14
 Shutdown Date: 2026-05-12
 First Observed: 2026-12-01
-Last Observed: 2026-12-01
+Last Observed: 2026-12-11
 
-OpenAI deprecations table: Past deprecations. Notice date: 2025-11-14. Shutdown date: 2026-05-12. Recommended replacement: [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation).</description>
-      <pubDate>Tue, 01 Dec 2026 18:47:40 GMT</pubDate>
+OpenAI deprecations table: Past deprecations. Notice date: 2025-11-14. Shutdown date: 2026-05-12. Recommended replacement: [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation.md).</description>
+      <pubDate>Fri, 11 Dec 2026 17:44:59 GMT</pubDate>
       <guid isPermaLink="false">OpenAI-dall-e-2-2026-05-12-e3b0c442</guid>
     </item>
     <item>
@@ -1567,10 +1567,10 @@ Model ID: dall-e-3
 Deprecation Date: 2025-11-14
 Shutdown Date: 2026-05-12
 First Observed: 2026-12-01
-Last Observed: 2026-12-01
+Last Observed: 2026-12-11
 
-OpenAI deprecations table: Past deprecations. Notice date: 2025-11-14. Shutdown date: 2026-05-12. Recommended replacement: [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation).</description>
-      <pubDate>Tue, 01 Dec 2026 18:47:40 GMT</pubDate>
+OpenAI deprecations table: Past deprecations. Notice date: 2025-11-14. Shutdown date: 2026-05-12. Recommended replacement: [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation.md).</description>
+      <pubDate>Fri, 11 Dec 2026 17:44:59 GMT</pubDate>
       <guid isPermaLink="false">OpenAI-dall-e-3-2026-05-12-e3b0c442</guid>
     </item>
     <item>
@@ -3423,17 +3423,17 @@ Gemini deprecations table: Veo models: Deprecated models. Release date: 2025-07-
     </item>
     <item>
       <title>Google: gemini-omni-1.1-flash</title>
-      <link>https://aistudio.google.com/docs/deprecations#gemini-omni-flash-models</link>
+      <link>https://aistudio.google.com/docs/deprecations#gemini-omni-flash-deprecated-models</link>
       <description>Provider: Google
 Model ID: gemini-omni-1.1-flash
-Deprecation Date: 2026-12-03
-Shutdown Date: 2026-12-03
+Deprecation Date: 2026-12-10
+Shutdown Date: 2026-12-10
 First Observed: 2026-11-20
-Last Observed: 2026-11-20
+Last Observed: 2026-12-11
 
-Gemini deprecations table: Gemini Omni Flash models. Release date: 2026-08-27. Shutdown date: 2026-12-03. Recommended replacement: gemini-omni-1.2-flash.</description>
-      <pubDate>Fri, 20 Nov 2026 09:46:24 GMT</pubDate>
-      <guid isPermaLink="false">Google-gemini-omni-1.1-flash-2026-12-03-e3b0c442</guid>
+Gemini deprecations table: Gemini Omni Flash models: Deprecated models. Release date: 2026-08-27. Shutdown date: 2026-12-10. Recommended replacement: gemini-omni-1.2-flash.</description>
+      <pubDate>Fri, 11 Dec 2026 17:45:00 GMT</pubDate>
+      <guid isPermaLink="false">Google-gemini-omni-1.1-flash-2026-12-10-e3b0c442</guid>
     </item>
     <item>
       <title>Google: gemini-omni-flash-preview</title>

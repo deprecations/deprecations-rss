@@ -1268,7 +1268,7 @@
       "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
       "title": "OpenAI: dashboard, Datasets, prompt optimizer,",
       "content_text": "",
-      "date_published": "2026-12-01T18:47:40.155479+00:00",
+      "date_published": "2026-12-11T17:44:59.632735+00:00",
       "_deprecation": {
         "provider": "OpenAI",
         "model_id": "dashboard, Datasets, prompt optimizer,",
@@ -1277,7 +1277,7 @@
         "announcement_date": "2026-12-01",
         "replacement_models": null,
         "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
+        "last_observed": "2026-12-11"
       },
       "tags": [
         "OpenAI",
@@ -1289,7 +1289,7 @@
       "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
       "title": "OpenAI: graders for eval workflows",
       "content_text": "",
-      "date_published": "2026-12-01T18:47:40.155483+00:00",
+      "date_published": "2026-12-11T17:44:59.632737+00:00",
       "_deprecation": {
         "provider": "OpenAI",
         "model_id": "graders for eval workflows",
@@ -1298,7 +1298,7 @@
         "announcement_date": "2026-12-01",
         "replacement_models": null,
         "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
+        "last_observed": "2026-12-11"
       },
       "tags": [
         "OpenAI",
@@ -1310,7 +1310,7 @@
       "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
       "title": "OpenAI: Agent Builder",
       "content_text": "",
-      "date_published": "2026-12-01T18:47:40.155515+00:00",
+      "date_published": "2026-12-11T17:44:59.632766+00:00",
       "_deprecation": {
         "provider": "OpenAI",
         "model_id": "Agent Builder",
@@ -1319,7 +1319,7 @@
         "announcement_date": "2026-12-01",
         "replacement_models": null,
         "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
+        "last_observed": "2026-12-11"
       },
       "tags": [
         "OpenAI",
@@ -2539,7 +2539,7 @@
       "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
       "title": "OpenAI: dall-e-2",
       "content_text": "",
-      "date_published": "2026-12-01T18:47:40.156644+00:00",
+      "date_published": "2026-12-11T17:44:59.633698+00:00",
       "_deprecation": {
         "provider": "OpenAI",
         "model_id": "dall-e-2",
@@ -2548,7 +2548,7 @@
         "announcement_date": "2026-12-01",
         "replacement_models": null,
         "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
+        "last_observed": "2026-12-11"
       },
       "tags": [
         "OpenAI",
@@ -2560,7 +2560,7 @@
       "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
       "title": "OpenAI: dall-e-3",
       "content_text": "",
-      "date_published": "2026-12-01T18:47:40.156670+00:00",
+      "date_published": "2026-12-11T17:44:59.633719+00:00",
       "_deprecation": {
         "provider": "OpenAI",
         "model_id": "dall-e-3",
@@ -2569,7 +2569,7 @@
         "announcement_date": "2026-12-01",
         "replacement_models": null,
         "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
+        "last_observed": "2026-12-11"
       },
       "tags": [
         "OpenAI",
@@ -5621,21 +5621,21 @@
     },
     {
       "id": "google-gemini-omni-1.1-flash",
-      "url": "https://aistudio.google.com/docs/deprecations#gemini-omni-flash-models",
+      "url": "https://aistudio.google.com/docs/deprecations#gemini-omni-flash-deprecated-models",
       "title": "Google: gemini-omni-1.1-flash",
       "content_text": "",
-      "date_published": "2026-11-20T09:46:24.925496+00:00",
+      "date_published": "2026-12-11T17:45:00.117728+00:00",
       "_deprecation": {
         "provider": "Google",
         "model_id": "gemini-omni-1.1-flash",
-        "shutdown_date": "2026-12-03",
-        "deprecation_date": "2026-12-03",
+        "shutdown_date": "2026-12-10",
+        "deprecation_date": "2026-12-10",
         "announcement_date": "2026-11-20",
         "replacement_models": [
           "gemini-omni-1.2-flash"
         ],
         "first_observed": "2026-11-20",
-        "last_observed": "2026-11-20"
+        "last_observed": "2026-12-11"
       },
       "tags": [
         "Google",
