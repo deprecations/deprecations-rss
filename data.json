@@ -273,6 +273,22 @@
   },
   {
     "provider": "OpenAI",
+    "model_id": "gpt-4o",
+    "announcement_date": "2026-12-13",
+    "shutdown_date": "2027-01-14",
+    "deprecation_date": "2026-10-14",
+    "replacement_models": [
+      "gpt-6-luna"
+    ],
+    "deprecation_context": "OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-10-14. Shutdown date: 2027-01-14. Recommended replacement: gpt-6-luna.",
+    "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
+    "content_hash": "06ebda704841f629",
+    "scraped_at": "2026-12-13T15:39:49.931750+00:00",
+    "first_observed": "2026-12-13",
+    "last_observed": "2026-12-13"
+  },
+  {
+    "provider": "OpenAI",
     "model_id": "gpt-4o-2024-08-06",
     "announcement_date": "2026-12-01",
     "shutdown_date": "2027-01-14",
@@ -305,6 +321,22 @@
   },
   {
     "provider": "OpenAI",
+    "model_id": "gpt-4o-mini",
+    "announcement_date": "2026-12-13",
+    "shutdown_date": "2027-01-14",
+    "deprecation_date": "2026-10-14",
+    "replacement_models": [
+      "gpt-6-luna"
+    ],
+    "deprecation_context": "OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-10-14. Shutdown date: 2027-01-14. Recommended replacement: gpt-6-luna.",
+    "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
+    "content_hash": "e0f31ebf3bcecc6c",
+    "scraped_at": "2026-12-13T15:39:49.931780+00:00",
+    "first_observed": "2026-12-13",
+    "last_observed": "2026-12-13"
+  },
+  {
+    "provider": "OpenAI",
     "model_id": "gpt-4o-mini-2024-07-18",
     "announcement_date": "2026-12-01",
     "shutdown_date": "2027-01-14",
@@ -321,6 +353,22 @@
   },
   {
     "provider": "OpenAI",
+    "model_id": "gpt-4.1",
+    "announcement_date": "2026-12-13",
+    "shutdown_date": "2027-01-14",
+    "deprecation_date": "2026-10-14",
+    "replacement_models": [
+      "gpt-6-luna"
+    ],
+    "deprecation_context": "OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-10-14. Shutdown date: 2027-01-14. Recommended replacement: gpt-6-luna.",
+    "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
+    "content_hash": "9ef99804e32f1413",
+    "scraped_at": "2026-12-13T15:39:49.931808+00:00",
+    "first_observed": "2026-12-13",
+    "last_observed": "2026-12-13"
+  },
+  {
+    "provider": "OpenAI",
     "model_id": "gpt-4.1-2025-04-14",
     "announcement_date": "2026-12-01",
     "shutdown_date": "2027-01-14",
@@ -334,6 +382,22 @@
     "scraped_at": "2026-12-01T18:47:40.151294+00:00",
     "first_observed": "2026-12-01",
     "last_observed": "2026-12-01"
+  },
+  {
+    "provider": "OpenAI",
+    "model_id": "gpt-4.1-mini",
+    "announcement_date": "2026-12-13",
+    "shutdown_date": "2027-01-14",
+    "deprecation_date": "2026-10-14",
+    "replacement_models": [
+      "gpt-6-luna"
+    ],
+    "deprecation_context": "OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-10-14. Shutdown date: 2027-01-14. Recommended replacement: gpt-6-luna.",
+    "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
+    "content_hash": "f129c8bcdeec8997",
+    "scraped_at": "2026-12-13T15:39:49.931835+00:00",
+    "first_observed": "2026-12-13",
+    "last_observed": "2026-12-13"
   },
   {
     "provider": "OpenAI",
