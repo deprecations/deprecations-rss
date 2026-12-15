@@ -13,282 +13,6 @@
   "language": "en-US",
   "items": [
     {
-      "id": "openai-gpt-5",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: gpt-5",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.150863+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "gpt-5",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6.2-sol"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-gpt-5-2025-08-07",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: gpt-5-2025-08-07",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.150890+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "gpt-5-2025-08-07",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6.2-sol"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-gpt-5-mini",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: gpt-5-mini",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.150952+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "gpt-5-mini",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6.1-terra"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-gpt-5-mini-2025-08-07",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: gpt-5-mini-2025-08-07",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.150957+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "gpt-5-mini-2025-08-07",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6.1-terra"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-gpt-5-nano",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: gpt-5-nano",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.150999+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "gpt-5-nano",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6-luna"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-gpt-5-nano-2025-08-07",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: gpt-5-nano-2025-08-07",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.151003+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "gpt-5-nano-2025-08-07",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6-luna"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-gpt-5-pro",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: gpt-5-pro",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.151039+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "gpt-5-pro",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6.2-sol"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-gpt-5-pro-2025-10-06",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: gpt-5-pro-2025-10-06",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.151042+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "gpt-5-pro-2025-10-06",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6.2-sol"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-o3",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: o3",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.151076+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "o3",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6.2-sol"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-o3-2025-04-16",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: o3-2025-04-16",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.151079+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "o3-2025-04-16",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6.2-sol"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-o3-pro",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: o3-pro",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.151112+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "o3-pro",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6.2-sol"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
-      "id": "openai-o3-pro-2025-06-10",
-      "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
-      "title": "OpenAI: o3-pro-2025-06-10",
-      "content_text": "",
-      "date_published": "2026-12-01T18:47:40.151115+00:00",
-      "_deprecation": {
-        "provider": "OpenAI",
-        "model_id": "o3-pro-2025-06-10",
-        "shutdown_date": "2026-12-11",
-        "deprecation_date": "2026-06-11",
-        "announcement_date": "2026-12-01",
-        "replacement_models": [
-          "gpt-6.2-sol"
-        ],
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-01"
-      },
-      "tags": [
-        "OpenAI",
-        "shutdown-2026"
-      ]
-    },
-    {
       "id": "openai-tts-1",
       "url": "https://platform.openai.com/docs/deprecations#upcoming-deprecations",
       "title": "OpenAI: tts-1",
@@ -1260,6 +984,282 @@
       ]
     },
     {
+      "id": "openai-gpt-5",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: gpt-5",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447180+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "gpt-5",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6.2-sol"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-gpt-5-2025-08-07",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: gpt-5-2025-08-07",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447193+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "gpt-5-2025-08-07",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6.2-sol"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-gpt-5-mini",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: gpt-5-mini",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447228+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "gpt-5-mini",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6.1-terra"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-gpt-5-mini-2025-08-07",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: gpt-5-mini-2025-08-07",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447231+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "gpt-5-mini-2025-08-07",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6.1-terra"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-gpt-5-nano",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: gpt-5-nano",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447264+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "gpt-5-nano",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6-luna"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-gpt-5-nano-2025-08-07",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: gpt-5-nano-2025-08-07",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447267+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "gpt-5-nano-2025-08-07",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6-luna"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-gpt-5-pro",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: gpt-5-pro",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447299+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "gpt-5-pro",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6.2-sol"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-gpt-5-pro-2025-10-06",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: gpt-5-pro-2025-10-06",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447302+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "gpt-5-pro-2025-10-06",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6.2-sol"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-o3",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: o3",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447333+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "o3",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6.2-sol"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-o3-2025-04-16",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: o3-2025-04-16",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447336+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "o3-2025-04-16",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6.2-sol"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-o3-pro",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: o3-pro",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447366+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "o3-pro",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6.2-sol"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
+      "id": "openai-o3-pro-2025-06-10",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: o3-pro-2025-06-10",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.447369+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "o3-pro-2025-06-10",
+        "shutdown_date": "2026-12-11",
+        "deprecation_date": "2026-06-11",
+        "announcement_date": "2026-12-01",
+        "replacement_models": [
+          "gpt-6.2-sol"
+        ],
+        "first_observed": "2026-12-01",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
       "id": "openai-gpt-image-1-mini",
       "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
       "title": "OpenAI: gpt-image-1-mini",
@@ -1398,20 +1398,20 @@
       ]
     },
     {
-      "id": "openai-agent-builder",
+      "id": "openai-<a-id=\"2026-06-03-agent-builder\"></a>agent-builder",
       "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
-      "title": "OpenAI: Agent Builder",
+      "title": "OpenAI: <a id=\"2026-06-03-agent-builder\"></a>Agent Builder",
       "content_text": "",
-      "date_published": "2026-12-11T17:44:59.632766+00:00",
+      "date_published": "2026-12-15T21:18:42.447545+00:00",
       "_deprecation": {
         "provider": "OpenAI",
-        "model_id": "Agent Builder",
+        "model_id": "<a id=\"2026-06-03-agent-builder\"></a>Agent Builder",
         "shutdown_date": "2026-11-30",
         "deprecation_date": "2026-06-03",
-        "announcement_date": "2026-12-01",
+        "announcement_date": "2026-12-15",
         "replacement_models": null,
-        "first_observed": "2026-12-01",
-        "last_observed": "2026-12-11"
+        "first_observed": "2026-12-15",
+        "last_observed": "2026-12-15"
       },
       "tags": [
         "OpenAI",
@@ -2669,6 +2669,27 @@
       ]
     },
     {
+      "id": "openai-<a-id=\"2025-09-15-realtime-api-beta\"></a>openai-beta-realtime=v1",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: <a id=\"2025-09-15-realtime-api-beta\"></a>OpenAI-Beta: realtime=v1",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.448732+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "<a id=\"2025-09-15-realtime-api-beta\"></a>OpenAI-Beta: realtime=v1",
+        "shutdown_date": "2026-05-12",
+        "deprecation_date": "2025-09-15",
+        "announcement_date": "2026-12-15",
+        "replacement_models": null,
+        "first_observed": "2026-12-15",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
       "id": "openai-gpt-4o-realtime-preview",
       "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
       "title": "OpenAI: gpt-4o-realtime-preview",
@@ -3199,6 +3220,27 @@
       "tags": [
         "OpenAI",
         "shutdown-2025"
+      ]
+    },
+    {
+      "id": "openai-<a-id=\"2024-10-02-assistants-api-beta-v1\"></a>openai-beta-assistants=v1",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: <a id=\"2024-10-02-assistants-api-beta-v1\"></a>OpenAI-Beta: assistants=v1",
+      "content_text": "",
+      "date_published": "2026-12-15T21:18:42.449337+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "<a id=\"2024-10-02-assistants-api-beta-v1\"></a>OpenAI-Beta: assistants=v1",
+        "shutdown_date": "2024-12-18",
+        "deprecation_date": "2024-10-02",
+        "announcement_date": "2026-12-15",
+        "replacement_models": null,
+        "first_observed": "2026-12-15",
+        "last_observed": "2026-12-15"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2024"
       ]
     },
     {
