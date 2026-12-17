@@ -678,6 +678,20 @@
   },
   {
     "provider": "OpenAI",
+    "model_id": "dashboard",
+    "announcement_date": "2026-12-17",
+    "shutdown_date": "2026-12-15",
+    "deprecation_date": "2026-05-07",
+    "replacement_models": null,
+    "deprecation_context": "OpenAI deprecations table: Past deprecations. Notice date: 2026-05-07. Shutdown date: 2026-12-15. Recommended replacement: [Use existing models and manage checkpoint access](#update-to-openais-self-serve-fine-tuning).",
+    "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+    "content_hash": "110692543a41278d",
+    "scraped_at": "2026-12-17T08:08:34.042199+00:00",
+    "first_observed": "2026-12-17",
+    "last_observed": "2026-12-17"
+  },
+  {
+    "provider": "OpenAI",
     "model_id": "gpt-5",
     "announcement_date": "2026-12-01",
     "shutdown_date": "2026-12-11",
@@ -5787,22 +5801,6 @@
     "scraped_at": "2026-09-11T07:04:55.621741+00:00",
     "first_observed": "2026-09-11",
     "last_observed": "2026-09-11"
-  },
-  {
-    "provider": "Azure",
-    "model_id": "gpt-live-1",
-    "announcement_date": "2026-11-19",
-    "shutdown_date": "2027-09-10",
-    "deprecation_date": "2027-09-10",
-    "replacement_models": [
-      "gpt-live-1.1"
-    ],
-    "deprecation_context": "Azure OpenAI",
-    "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
-    "content_hash": "90737b5aa9dd3dbc",
-    "scraped_at": "2026-12-10T16:30:02.474835+00:00",
-    "first_observed": "2026-11-19",
-    "last_observed": "2026-12-10"
   },
   {
     "provider": "Azure",

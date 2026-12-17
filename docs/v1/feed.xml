@@ -4,7 +4,7 @@
     <title>AI Model Deprecations</title>
     <link>https://deprecations.info/</link>
     <description>RSS feed tracking deprecations across major AI providers</description>
-    <lastBuildDate>Tue, 15 Dec 2026 21:18:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:08:34 GMT</lastBuildDate>
     <item>
       <title>OpenAI: tts-1</title>
       <link>https://platform.openai.com/docs/deprecations#upcoming-deprecations</link>
@@ -592,6 +592,20 @@ Last Observed: 2026-12-02
 OpenAI deprecations table: Upcoming deprecations. Notice date: 2026-12-01. Shutdown date: 2027-06-01. Recommended replacement: gpt-live-1.1.</description>
       <pubDate>Wed, 02 Dec 2026 23:58:33 GMT</pubDate>
       <guid isPermaLink="false">OpenAI-gpt-live-1-2027-06-01-e3b0c442</guid>
+    </item>
+    <item>
+      <title>OpenAI: dashboard</title>
+      <link>https://platform.openai.com/docs/deprecations#past-deprecations</link>
+      <description>Provider: OpenAI
+Model ID: dashboard
+Deprecation Date: 2026-05-07
+Shutdown Date: 2026-12-15
+First Observed: 2026-12-17
+Last Observed: 2026-12-17
+
+OpenAI deprecations table: Past deprecations. Notice date: 2026-05-07. Shutdown date: 2026-12-15. Recommended replacement: [Use existing models and manage checkpoint access](#update-to-openais-self-serve-fine-tuning).</description>
+      <pubDate>Thu, 17 Dec 2026 08:08:34 GMT</pubDate>
+      <guid isPermaLink="false">OpenAI-dashboard-2026-12-15-e3b0c442</guid>
     </item>
     <item>
       <title>OpenAI: gpt-5</title>
@@ -5180,20 +5194,6 @@ Last Observed: 2026-09-11
 Azure OpenAI</description>
       <pubDate>Fri, 11 Sep 2026 07:04:55 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-image-2.5-sunburst-2027-09-09-e3b0c442</guid>
-    </item>
-    <item>
-      <title>Azure: gpt-live-1</title>
-      <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
-      <description>Provider: Azure
-Model ID: gpt-live-1
-Deprecation Date: 2027-09-10
-Shutdown Date: 2027-09-10
-First Observed: 2026-11-19
-Last Observed: 2026-12-10
-
-Azure OpenAI</description>
-      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
-      <guid isPermaLink="false">Azure-gpt-live-1-2027-09-10-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: gpt-live-transcribe</title>

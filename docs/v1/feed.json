@@ -984,6 +984,27 @@
       ]
     },
     {
+      "id": "openai-dashboard",
+      "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
+      "title": "OpenAI: dashboard",
+      "content_text": "",
+      "date_published": "2026-12-17T08:08:34.042199+00:00",
+      "_deprecation": {
+        "provider": "OpenAI",
+        "model_id": "dashboard",
+        "shutdown_date": "2026-12-15",
+        "deprecation_date": "2026-05-07",
+        "announcement_date": "2026-12-17",
+        "replacement_models": null,
+        "first_observed": "2026-12-17",
+        "last_observed": "2026-12-17"
+      },
+      "tags": [
+        "OpenAI",
+        "shutdown-2026"
+      ]
+    },
+    {
       "id": "openai-gpt-5",
       "url": "https://platform.openai.com/docs/deprecations#past-deprecations",
       "title": "OpenAI: gpt-5",
@@ -8358,29 +8379,6 @@
         "replacement_models": null,
         "first_observed": "2026-09-11",
         "last_observed": "2026-09-11"
-      },
-      "tags": [
-        "Azure",
-        "shutdown-2027"
-      ]
-    },
-    {
-      "id": "azure-gpt-live-1",
-      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
-      "title": "Azure: gpt-live-1",
-      "content_text": "",
-      "date_published": "2026-12-10T16:30:02.474835+00:00",
-      "_deprecation": {
-        "provider": "Azure",
-        "model_id": "gpt-live-1",
-        "shutdown_date": "2027-09-10",
-        "deprecation_date": "2027-09-10",
-        "announcement_date": "2026-11-19",
-        "replacement_models": [
-          "gpt-live-1.1"
-        ],
-        "first_observed": "2026-11-19",
-        "last_observed": "2026-12-10"
       },
       "tags": [
         "Azure",
