@@ -4,7 +4,7 @@
     <title>AI Model Deprecations</title>
     <link>https://deprecations.info/</link>
     <description>RSS feed tracking deprecations across major AI providers</description>
-    <lastBuildDate>Thu, 17 Dec 2026 08:08:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:51:22 GMT</lastBuildDate>
     <item>
       <title>OpenAI: tts-1</title>
       <link>https://platform.openai.com/docs/deprecations#upcoming-deprecations</link>
@@ -5130,42 +5130,42 @@ Azure OpenAI</description>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: gpt-image-1-mini
-Deprecation Date: 2027-04-07
-Shutdown Date: 2027-04-07
+Deprecation Date: 2027-03-01
+Shutdown Date: 2027-03-01
 First Observed: 2026-04-25
-Last Observed: 2026-04-25
+Last Observed: 2026-12-18
 
 Azure OpenAI</description>
-      <pubDate>Sat, 25 Apr 2026 04:37:34 GMT</pubDate>
-      <guid isPermaLink="false">Azure-gpt-image-1-mini-2027-04-07-e3b0c442</guid>
+      <pubDate>Fri, 18 Dec 2026 07:51:22 GMT</pubDate>
+      <guid isPermaLink="false">Azure-gpt-image-1-mini-2027-03-01-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: gpt-image-1.5</title>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: gpt-image-1.5
-Deprecation Date: 2027-06-16
-Shutdown Date: 2027-06-16
+Deprecation Date: 2027-03-01
+Shutdown Date: 2027-03-01
 First Observed: 2026-04-25
-Last Observed: 2026-11-19
+Last Observed: 2026-12-18
 
 Azure OpenAI</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
-      <guid isPermaLink="false">Azure-gpt-image-1.5-2027-06-16-e3b0c442</guid>
+      <pubDate>Fri, 18 Dec 2026 07:51:22 GMT</pubDate>
+      <guid isPermaLink="false">Azure-gpt-image-1.5-2027-03-01-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: gpt-image-2</title>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
 Model ID: gpt-image-2
-Deprecation Date: 2027-10-21
-Shutdown Date: 2027-10-21
+Deprecation Date: 2027-03-01
+Shutdown Date: 2027-03-01
 First Observed: 2026-04-28
-Last Observed: 2026-07-31
+Last Observed: 2026-12-18
 
 Azure OpenAI</description>
-      <pubDate>Fri, 31 Jul 2026 05:37:13 GMT</pubDate>
-      <guid isPermaLink="false">Azure-gpt-image-2-2027-10-21-e3b0c442</guid>
+      <pubDate>Fri, 18 Dec 2026 07:51:22 GMT</pubDate>
+      <guid isPermaLink="false">Azure-gpt-image-2-2027-03-01-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: gpt-image-2.5-flare</title>
@@ -5224,20 +5224,6 @@ Azure OpenAI</description>
       <guid isPermaLink="false">Azure-gpt-realtime-2027-03-02-e3b0c442</guid>
     </item>
     <item>
-      <title>Azure: gpt-realtime-1.5</title>
-      <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
-      <description>Provider: Azure
-Model ID: gpt-realtime-1.5
-Deprecation Date: 2027-08-24
-Shutdown Date: 2027-08-24
-First Observed: 2026-04-25
-Last Observed: 2026-12-10
-
-Azure OpenAI</description>
-      <pubDate>Thu, 10 Dec 2026 16:30:02 GMT</pubDate>
-      <guid isPermaLink="false">Azure-gpt-realtime-1.5-2027-08-24-e3b0c442</guid>
-    </item>
-    <item>
       <title>Azure: gpt-realtime-2</title>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
@@ -5250,34 +5236,6 @@ Last Observed: 2026-10-24
 Azure OpenAI</description>
       <pubDate>Sat, 24 Oct 2026 06:57:09 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-realtime-2-2027-01-20-e3b0c442</guid>
-    </item>
-    <item>
-      <title>Azure: gpt-realtime-2.1</title>
-      <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
-      <description>Provider: Azure
-Model ID: gpt-realtime-2.1
-Deprecation Date: 2027-07-31
-Shutdown Date: 2027-07-31
-First Observed: 2026-07-09
-Last Observed: 2026-11-19
-
-Azure OpenAI</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
-      <guid isPermaLink="false">Azure-gpt-realtime-2.1-2027-07-31-e3b0c442</guid>
-    </item>
-    <item>
-      <title>Azure: gpt-realtime-2.1-mini</title>
-      <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
-      <description>Provider: Azure
-Model ID: gpt-realtime-2.1-mini
-Deprecation Date: 2027-07-31
-Shutdown Date: 2027-07-31
-First Observed: 2026-07-09
-Last Observed: 2026-11-19
-
-Azure OpenAI</description>
-      <pubDate>Thu, 19 Nov 2026 09:58:12 GMT</pubDate>
-      <guid isPermaLink="false">Azure-gpt-realtime-2.1-mini-2027-07-31-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: gpt-realtime-mini</title>
