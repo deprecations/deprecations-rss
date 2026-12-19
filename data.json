@@ -5194,13 +5194,15 @@
     "announcement_date": "2026-04-25",
     "shutdown_date": "2027-04-14",
     "deprecation_date": "2027-04-14",
-    "replacement_models": null,
+    "replacement_models": [
+      "Global"
+    ],
     "deprecation_context": "Azure OpenAI",
     "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
     "content_hash": "488513bf55c5ac3d",
-    "scraped_at": "2026-07-25T05:16:05.255881+00:00",
+    "scraped_at": "2026-12-19T07:32:32.895247+00:00",
     "first_observed": "2026-04-25",
-    "last_observed": "2026-07-25"
+    "last_observed": "2026-12-19"
   },
   {
     "provider": "Azure",
@@ -5223,14 +5225,14 @@
     "shutdown_date": "2027-01-14",
     "deprecation_date": "2027-01-14",
     "replacement_models": [
-      "gpt-5.1"
+      "Global"
     ],
     "deprecation_context": "Azure OpenAI",
     "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
     "content_hash": "633d2a6b0748ddc8",
-    "scraped_at": "2026-10-31T08:05:48.194291+00:00",
+    "scraped_at": "2026-12-19T07:32:32.895319+00:00",
     "first_observed": "2026-04-25",
-    "last_observed": "2026-10-31"
+    "last_observed": "2026-12-19"
   },
   {
     "provider": "Azure",
@@ -5238,13 +5240,15 @@
     "announcement_date": "2026-04-25",
     "shutdown_date": "2027-04-14",
     "deprecation_date": "2027-04-14",
-    "replacement_models": null,
+    "replacement_models": [
+      "Global"
+    ],
     "deprecation_context": "Azure OpenAI",
     "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
     "content_hash": "f2957c54b4259733",
-    "scraped_at": "2026-07-31T05:37:13.529465+00:00",
+    "scraped_at": "2026-12-19T07:32:32.895412+00:00",
     "first_observed": "2026-04-25",
-    "last_observed": "2026-07-31"
+    "last_observed": "2026-12-19"
   },
   {
     "provider": "Azure",
@@ -5738,13 +5742,15 @@
     "announcement_date": "2026-04-25",
     "shutdown_date": "2027-03-01",
     "deprecation_date": "2027-03-01",
-    "replacement_models": null,
+    "replacement_models": [
+      "gpt-image-2.6-flare"
+    ],
     "deprecation_context": "Azure OpenAI",
     "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
     "content_hash": "4caf28893bd5f4a1",
-    "scraped_at": "2026-12-18T07:51:22.129832+00:00",
+    "scraped_at": "2026-12-19T07:32:32.896457+00:00",
     "first_observed": "2026-04-25",
-    "last_observed": "2026-12-18"
+    "last_observed": "2026-12-19"
   },
   {
     "provider": "Azure",
@@ -5752,13 +5758,15 @@
     "announcement_date": "2026-04-25",
     "shutdown_date": "2027-03-01",
     "deprecation_date": "2027-03-01",
-    "replacement_models": null,
+    "replacement_models": [
+      "gpt-image-2.6-flare"
+    ],
     "deprecation_context": "Azure OpenAI",
     "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
     "content_hash": "faa9fbc74f9eb0f9",
-    "scraped_at": "2026-12-18T07:51:22.129863+00:00",
+    "scraped_at": "2026-12-19T07:32:32.896483+00:00",
     "first_observed": "2026-04-25",
-    "last_observed": "2026-12-18"
+    "last_observed": "2026-12-19"
   },
   {
     "provider": "Azure",
@@ -5766,13 +5774,16 @@
     "announcement_date": "2026-04-28",
     "shutdown_date": "2027-03-01",
     "deprecation_date": "2027-03-01",
-    "replacement_models": null,
+    "replacement_models": [
+      "gpt-image-2.6-flare",
+      "gpt-image-2.6-sunburst"
+    ],
     "deprecation_context": "Azure OpenAI",
     "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
     "content_hash": "f88398ef77d0521d",
-    "scraped_at": "2026-12-18T07:51:22.129893+00:00",
+    "scraped_at": "2026-12-19T07:32:32.896511+00:00",
     "first_observed": "2026-04-28",
-    "last_observed": "2026-12-18"
+    "last_observed": "2026-12-19"
   },
   {
     "provider": "Azure",
@@ -5801,6 +5812,34 @@
     "scraped_at": "2026-09-11T07:04:55.621741+00:00",
     "first_observed": "2026-09-11",
     "last_observed": "2026-09-11"
+  },
+  {
+    "provider": "Azure",
+    "model_id": "gpt-image-2.6-flare",
+    "announcement_date": "2026-12-19",
+    "shutdown_date": "2027-11-04",
+    "deprecation_date": "2027-11-04",
+    "replacement_models": null,
+    "deprecation_context": "Azure OpenAI",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
+    "content_hash": "214232905bf1aac6",
+    "scraped_at": "2026-12-19T07:32:32.896581+00:00",
+    "first_observed": "2026-12-19",
+    "last_observed": "2026-12-19"
+  },
+  {
+    "provider": "Azure",
+    "model_id": "gpt-image-2.6-sunburst",
+    "announcement_date": "2026-12-19",
+    "shutdown_date": "2027-11-04",
+    "deprecation_date": "2027-11-04",
+    "replacement_models": null,
+    "deprecation_context": "Azure OpenAI",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
+    "content_hash": "659d1f69b59c1f4d",
+    "scraped_at": "2026-12-19T07:32:32.896605+00:00",
+    "first_observed": "2026-12-19",
+    "last_observed": "2026-12-19"
   },
   {
     "provider": "Azure",

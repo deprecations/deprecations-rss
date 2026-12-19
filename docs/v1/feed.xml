@@ -4,7 +4,7 @@
     <title>AI Model Deprecations</title>
     <link>https://deprecations.info/</link>
     <description>RSS feed tracking deprecations across major AI providers</description>
-    <lastBuildDate>Fri, 18 Dec 2026 07:51:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:32:32 GMT</lastBuildDate>
     <item>
       <title>OpenAI: tts-1</title>
       <link>https://platform.openai.com/docs/deprecations#upcoming-deprecations</link>
@@ -4601,10 +4601,10 @@ Model ID: gpt-4.1-mini
 Deprecation Date: 2027-04-14
 Shutdown Date: 2027-04-14
 First Observed: 2026-04-25
-Last Observed: 2026-07-25
+Last Observed: 2026-12-19
 
 Azure OpenAI</description>
-      <pubDate>Sat, 25 Jul 2026 05:16:05 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:32:32 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-4.1-mini-2027-04-14-e3b0c442</guid>
     </item>
     <item>
@@ -4629,10 +4629,10 @@ Model ID: gpt-4o
 Deprecation Date: 2027-01-14
 Shutdown Date: 2027-01-14
 First Observed: 2026-04-25
-Last Observed: 2026-10-31
+Last Observed: 2026-12-19
 
 Azure OpenAI</description>
-      <pubDate>Sat, 31 Oct 2026 08:05:48 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:32:32 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-4o-2027-01-14-e3b0c442</guid>
     </item>
     <item>
@@ -4643,10 +4643,10 @@ Model ID: gpt-4o-mini
 Deprecation Date: 2027-04-14
 Shutdown Date: 2027-04-14
 First Observed: 2026-04-25
-Last Observed: 2026-07-31
+Last Observed: 2026-12-19
 
 Azure OpenAI</description>
-      <pubDate>Fri, 31 Jul 2026 05:37:13 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:32:32 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-4o-mini-2027-04-14-e3b0c442</guid>
     </item>
     <item>
@@ -5133,10 +5133,10 @@ Model ID: gpt-image-1-mini
 Deprecation Date: 2027-03-01
 Shutdown Date: 2027-03-01
 First Observed: 2026-04-25
-Last Observed: 2026-12-18
+Last Observed: 2026-12-19
 
 Azure OpenAI</description>
-      <pubDate>Fri, 18 Dec 2026 07:51:22 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:32:32 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-image-1-mini-2027-03-01-e3b0c442</guid>
     </item>
     <item>
@@ -5147,10 +5147,10 @@ Model ID: gpt-image-1.5
 Deprecation Date: 2027-03-01
 Shutdown Date: 2027-03-01
 First Observed: 2026-04-25
-Last Observed: 2026-12-18
+Last Observed: 2026-12-19
 
 Azure OpenAI</description>
-      <pubDate>Fri, 18 Dec 2026 07:51:22 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:32:32 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-image-1.5-2027-03-01-e3b0c442</guid>
     </item>
     <item>
@@ -5161,10 +5161,10 @@ Model ID: gpt-image-2
 Deprecation Date: 2027-03-01
 Shutdown Date: 2027-03-01
 First Observed: 2026-04-28
-Last Observed: 2026-12-18
+Last Observed: 2026-12-19
 
 Azure OpenAI</description>
-      <pubDate>Fri, 18 Dec 2026 07:51:22 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 07:32:32 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-image-2-2027-03-01-e3b0c442</guid>
     </item>
     <item>
@@ -5194,6 +5194,34 @@ Last Observed: 2026-09-11
 Azure OpenAI</description>
       <pubDate>Fri, 11 Sep 2026 07:04:55 GMT</pubDate>
       <guid isPermaLink="false">Azure-gpt-image-2.5-sunburst-2027-09-09-e3b0c442</guid>
+    </item>
+    <item>
+      <title>Azure: gpt-image-2.6-flare</title>
+      <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
+      <description>Provider: Azure
+Model ID: gpt-image-2.6-flare
+Deprecation Date: 2027-11-04
+Shutdown Date: 2027-11-04
+First Observed: 2026-12-19
+Last Observed: 2026-12-19
+
+Azure OpenAI</description>
+      <pubDate>Sat, 19 Dec 2026 07:32:32 GMT</pubDate>
+      <guid isPermaLink="false">Azure-gpt-image-2.6-flare-2027-11-04-e3b0c442</guid>
+    </item>
+    <item>
+      <title>Azure: gpt-image-2.6-sunburst</title>
+      <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
+      <description>Provider: Azure
+Model ID: gpt-image-2.6-sunburst
+Deprecation Date: 2027-11-04
+Shutdown Date: 2027-11-04
+First Observed: 2026-12-19
+Last Observed: 2026-12-19
+
+Azure OpenAI</description>
+      <pubDate>Sat, 19 Dec 2026 07:32:32 GMT</pubDate>
+      <guid isPermaLink="false">Azure-gpt-image-2.6-sunburst-2027-11-04-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: gpt-live-transcribe</title>

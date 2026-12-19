@@ -7475,16 +7475,18 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-4.1-mini",
       "content_text": "",
-      "date_published": "2026-07-25T05:16:05.255881+00:00",
+      "date_published": "2026-12-19T07:32:32.895247+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-4.1-mini",
         "shutdown_date": "2027-04-14",
         "deprecation_date": "2027-04-14",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "Global"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-07-25"
+        "last_observed": "2026-12-19"
       },
       "tags": [
         "Azure",
@@ -7517,7 +7519,7 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-4o",
       "content_text": "",
-      "date_published": "2026-10-31T08:05:48.194291+00:00",
+      "date_published": "2026-12-19T07:32:32.895319+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-4o",
@@ -7525,10 +7527,10 @@
         "deprecation_date": "2027-01-14",
         "announcement_date": "2026-04-25",
         "replacement_models": [
-          "gpt-5.1"
+          "Global"
         ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-10-31"
+        "last_observed": "2026-12-19"
       },
       "tags": [
         "Azure",
@@ -7540,16 +7542,18 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-4o-mini",
       "content_text": "",
-      "date_published": "2026-07-31T05:37:13.529465+00:00",
+      "date_published": "2026-12-19T07:32:32.895412+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-4o-mini",
         "shutdown_date": "2027-04-14",
         "deprecation_date": "2027-04-14",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "Global"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-07-31"
+        "last_observed": "2026-12-19"
       },
       "tags": [
         "Azure",
@@ -8285,16 +8289,18 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-image-1-mini",
       "content_text": "",
-      "date_published": "2026-12-18T07:51:22.129832+00:00",
+      "date_published": "2026-12-19T07:32:32.896457+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-image-1-mini",
         "shutdown_date": "2027-03-01",
         "deprecation_date": "2027-03-01",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-image-2.6-flare"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-12-18"
+        "last_observed": "2026-12-19"
       },
       "tags": [
         "Azure",
@@ -8306,16 +8312,18 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-image-1.5",
       "content_text": "",
-      "date_published": "2026-12-18T07:51:22.129863+00:00",
+      "date_published": "2026-12-19T07:32:32.896483+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-image-1.5",
         "shutdown_date": "2027-03-01",
         "deprecation_date": "2027-03-01",
         "announcement_date": "2026-04-25",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-image-2.6-flare"
+        ],
         "first_observed": "2026-04-25",
-        "last_observed": "2026-12-18"
+        "last_observed": "2026-12-19"
       },
       "tags": [
         "Azure",
@@ -8327,16 +8335,19 @@
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: gpt-image-2",
       "content_text": "",
-      "date_published": "2026-12-18T07:51:22.129893+00:00",
+      "date_published": "2026-12-19T07:32:32.896511+00:00",
       "_deprecation": {
         "provider": "Azure",
         "model_id": "gpt-image-2",
         "shutdown_date": "2027-03-01",
         "deprecation_date": "2027-03-01",
         "announcement_date": "2026-04-28",
-        "replacement_models": null,
+        "replacement_models": [
+          "gpt-image-2.6-flare",
+          "gpt-image-2.6-sunburst"
+        ],
         "first_observed": "2026-04-28",
-        "last_observed": "2026-12-18"
+        "last_observed": "2026-12-19"
       },
       "tags": [
         "Azure",
@@ -8379,6 +8390,48 @@
         "replacement_models": null,
         "first_observed": "2026-09-11",
         "last_observed": "2026-09-11"
+      },
+      "tags": [
+        "Azure",
+        "shutdown-2027"
+      ]
+    },
+    {
+      "id": "azure-gpt-image-2.6-flare",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
+      "title": "Azure: gpt-image-2.6-flare",
+      "content_text": "",
+      "date_published": "2026-12-19T07:32:32.896581+00:00",
+      "_deprecation": {
+        "provider": "Azure",
+        "model_id": "gpt-image-2.6-flare",
+        "shutdown_date": "2027-11-04",
+        "deprecation_date": "2027-11-04",
+        "announcement_date": "2026-12-19",
+        "replacement_models": null,
+        "first_observed": "2026-12-19",
+        "last_observed": "2026-12-19"
+      },
+      "tags": [
+        "Azure",
+        "shutdown-2027"
+      ]
+    },
+    {
+      "id": "azure-gpt-image-2.6-sunburst",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
+      "title": "Azure: gpt-image-2.6-sunburst",
+      "content_text": "",
+      "date_published": "2026-12-19T07:32:32.896605+00:00",
+      "_deprecation": {
+        "provider": "Azure",
+        "model_id": "gpt-image-2.6-sunburst",
+        "shutdown_date": "2027-11-04",
+        "deprecation_date": "2027-11-04",
+        "announcement_date": "2026-12-19",
+        "replacement_models": null,
+        "first_observed": "2026-12-19",
+        "last_observed": "2026-12-19"
       },
       "tags": [
         "Azure",
