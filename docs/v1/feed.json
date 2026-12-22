@@ -4120,7 +4120,7 @@
       "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations#2026-11-23-claude-opus-4-5-model",
       "title": "Anthropic: claude-opus-4-5-20251101",
       "content_text": "",
-      "date_published": "2026-11-24T12:05:53.270485+00:00",
+      "date_published": "2026-12-22T08:33:42.421590+00:00",
       "_deprecation": {
         "provider": "Anthropic",
         "model_id": "claude-opus-4-5-20251101",
@@ -4128,10 +4128,11 @@
         "deprecation_date": "2026-11-23",
         "announcement_date": "2026-11-24",
         "replacement_models": [
+          "claude-opus-5-6",
           "claude-opus-5-5"
         ],
         "first_observed": "2026-11-24",
-        "last_observed": "2026-11-24"
+        "last_observed": "2026-12-22"
       },
       "tags": [
         "Anthropic",
@@ -4189,7 +4190,7 @@
       "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations#2026-09-30-claude-sonnet-4-5-model",
       "title": "Anthropic: claude-sonnet-4-5-20250929",
       "content_text": "",
-      "date_published": "2026-12-01T18:47:40.338343+00:00",
+      "date_published": "2026-12-22T08:33:42.421628+00:00",
       "_deprecation": {
         "provider": "Anthropic",
         "model_id": "claude-sonnet-4-5-20250929",
@@ -4197,10 +4198,10 @@
         "deprecation_date": "2026-09-30",
         "announcement_date": "2026-10-01",
         "replacement_models": [
-          "claude-sonnet-5-5"
+          "claude-sonnet-5-6"
         ],
         "first_observed": "2026-10-01",
-        "last_observed": "2026-12-01"
+        "last_observed": "2026-12-22"
       },
       "tags": [
         "Anthropic",
