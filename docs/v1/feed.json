@@ -9979,27 +9979,6 @@
       ]
     },
     {
-      "id": "azure-claude-sonnet-4-6",
-      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
-      "title": "Azure: claude-sonnet-4-6",
-      "content_text": "",
-      "date_published": "2026-08-28T13:55:33.561185+00:00",
-      "_deprecation": {
-        "provider": "Azure",
-        "model_id": "claude-sonnet-4-6",
-        "shutdown_date": "2027-02-10",
-        "deprecation_date": "2027-02-10",
-        "announcement_date": "2026-04-28",
-        "replacement_models": null,
-        "first_observed": "2026-04-28",
-        "last_observed": "2026-08-28"
-      },
-      "tags": [
-        "Azure",
-        "shutdown-2027"
-      ]
-    },
-    {
       "id": "azure-claude-sonnet-4-5",
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: claude-sonnet-4-5",
@@ -10020,27 +9999,6 @@
       "tags": [
         "Azure",
         "shutdown-2026"
-      ]
-    },
-    {
-      "id": "azure-claude-opus-5-5-fast",
-      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
-      "title": "Azure: claude-opus-5-5-fast",
-      "content_text": "",
-      "date_published": "2026-10-17T06:41:16.128603+00:00",
-      "_deprecation": {
-        "provider": "Azure",
-        "model_id": "claude-opus-5-5-fast",
-        "shutdown_date": "2027-01-15",
-        "deprecation_date": "2027-01-15",
-        "announcement_date": "2026-10-17",
-        "replacement_models": null,
-        "first_observed": "2026-10-17",
-        "last_observed": "2026-10-17"
-      },
-      "tags": [
-        "Azure",
-        "shutdown-2027"
       ]
     },
     {
@@ -10107,27 +10065,6 @@
       ]
     },
     {
-      "id": "azure-claude-opus-4-6",
-      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
-      "title": "Azure: claude-opus-4-6",
-      "content_text": "",
-      "date_published": "2026-08-28T13:55:33.561600+00:00",
-      "_deprecation": {
-        "provider": "Azure",
-        "model_id": "claude-opus-4-6",
-        "shutdown_date": "2027-02-02",
-        "deprecation_date": "2027-02-02",
-        "announcement_date": "2026-04-28",
-        "replacement_models": null,
-        "first_observed": "2026-04-28",
-        "last_observed": "2026-08-28"
-      },
-      "tags": [
-        "Azure",
-        "shutdown-2027"
-      ]
-    },
-    {
       "id": "azure-claude-opus-4-5",
       "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
       "title": "Azure: claude-opus-4-5",
@@ -10141,29 +10078,6 @@
         "announcement_date": "2026-04-28",
         "replacement_models": [
           "claude-opus-5-5"
-        ],
-        "first_observed": "2026-04-28",
-        "last_observed": "2026-11-14"
-      },
-      "tags": [
-        "Azure",
-        "shutdown-2027"
-      ]
-    },
-    {
-      "id": "azure-claude-haiku-4-5",
-      "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
-      "title": "Azure: claude-haiku-4-5",
-      "content_text": "",
-      "date_published": "2026-11-14T08:42:36.135780+00:00",
-      "_deprecation": {
-        "provider": "Azure",
-        "model_id": "claude-haiku-4-5",
-        "shutdown_date": "2027-02-22",
-        "deprecation_date": "2027-02-22",
-        "announcement_date": "2026-04-28",
-        "replacement_models": [
-          "claude-haiku-5-5"
         ],
         "first_observed": "2026-04-28",
         "last_observed": "2026-11-14"

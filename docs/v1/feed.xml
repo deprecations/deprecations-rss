@@ -6232,20 +6232,6 @@ Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Host
       <guid isPermaLink="false">Azure-claude-sonnet-5-2027-06-30-e3b0c442</guid>
     </item>
     <item>
-      <title>Azure: claude-sonnet-4-6</title>
-      <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
-      <description>Provider: Azure
-Model ID: claude-sonnet-4-6
-Deprecation Date: 2027-02-10
-Shutdown Date: 2027-02-10
-First Observed: 2026-04-28
-Last Observed: 2026-08-28
-
-Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Hosted on Anthropic infrastructureVersion 2: Hosted on Azure</description>
-      <pubDate>Fri, 28 Aug 2026 13:55:33 GMT</pubDate>
-      <guid isPermaLink="false">Azure-claude-sonnet-4-6-2027-02-10-e3b0c442</guid>
-    </item>
-    <item>
       <title>Azure: claude-sonnet-4-5</title>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
@@ -6258,20 +6244,6 @@ Last Observed: 2026-10-02
 Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Hosted on Anthropic infrastructureVersion 2: Hosted on Azure</description>
       <pubDate>Fri, 02 Oct 2026 08:03:21 GMT</pubDate>
       <guid isPermaLink="false">Azure-claude-sonnet-4-5-2026-11-30-e3b0c442</guid>
-    </item>
-    <item>
-      <title>Azure: claude-opus-5-5-fast</title>
-      <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
-      <description>Provider: Azure
-Model ID: claude-opus-5-5-fast
-Deprecation Date: 2027-01-15
-Shutdown Date: 2027-01-15
-First Observed: 2026-10-17
-Last Observed: 2026-10-17
-
-Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Hosted on Anthropic infrastructureVersion 2: Hosted on Azure</description>
-      <pubDate>Sat, 17 Oct 2026 06:41:16 GMT</pubDate>
-      <guid isPermaLink="false">Azure-claude-opus-5-5-fast-2027-01-15-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: claude-opus-5</title>
@@ -6316,20 +6288,6 @@ Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Host
       <guid isPermaLink="false">Azure-claude-opus-4-7-2027-04-06-e3b0c442</guid>
     </item>
     <item>
-      <title>Azure: claude-opus-4-6</title>
-      <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
-      <description>Provider: Azure
-Model ID: claude-opus-4-6
-Deprecation Date: 2027-02-02
-Shutdown Date: 2027-02-02
-First Observed: 2026-04-28
-Last Observed: 2026-08-28
-
-Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Hosted on Anthropic infrastructureVersion 2: Hosted on Azure</description>
-      <pubDate>Fri, 28 Aug 2026 13:55:33 GMT</pubDate>
-      <guid isPermaLink="false">Azure-claude-opus-4-6-2027-02-02-e3b0c442</guid>
-    </item>
-    <item>
       <title>Azure: claude-opus-4-5</title>
       <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
       <description>Provider: Azure
@@ -6342,20 +6300,6 @@ Last Observed: 2026-11-14
 Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Hosted on Anthropic infrastructureVersion 2: Hosted on Azure</description>
       <pubDate>Sat, 14 Nov 2026 08:42:36 GMT</pubDate>
       <guid isPermaLink="false">Azure-claude-opus-4-5-2027-02-22-e3b0c442</guid>
-    </item>
-    <item>
-      <title>Azure: claude-haiku-4-5</title>
-      <link>https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models</link>
-      <description>Provider: Azure
-Model ID: claude-haiku-4-5
-Deprecation Date: 2027-02-22
-Shutdown Date: 2027-02-22
-First Observed: 2026-04-28
-Last Observed: 2026-11-14
-
-Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Hosted on Anthropic infrastructureVersion 2: Hosted on Azure</description>
-      <pubDate>Sat, 14 Nov 2026 08:42:36 GMT</pubDate>
-      <guid isPermaLink="false">Azure-claude-haiku-4-5-2027-02-22-e3b0c442</guid>
     </item>
     <item>
       <title>Azure: claude-fable-5-1</title>

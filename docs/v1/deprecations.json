@@ -6879,20 +6879,6 @@
   },
   {
     "provider": "Azure",
-    "model_id": "claude-sonnet-4-6",
-    "announcement_date": "2026-04-28",
-    "shutdown_date": "2027-02-10",
-    "deprecation_date": "2027-02-10",
-    "replacement_models": null,
-    "deprecation_context": "Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Hosted on Anthropic infrastructureVersion 2: Hosted on Azure",
-    "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
-    "content_hash": "784737b55af9c8f5",
-    "scraped_at": "2026-08-28T13:55:33.561185+00:00",
-    "first_observed": "2026-04-28",
-    "last_observed": "2026-08-28"
-  },
-  {
-    "provider": "Azure",
     "model_id": "claude-sonnet-4-5",
     "announcement_date": "2026-04-28",
     "shutdown_date": "2026-11-30",
@@ -6906,20 +6892,6 @@
     "scraped_at": "2026-10-02T08:03:21.546661+00:00",
     "first_observed": "2026-04-28",
     "last_observed": "2026-10-02"
-  },
-  {
-    "provider": "Azure",
-    "model_id": "claude-opus-5-5-fast",
-    "announcement_date": "2026-10-17",
-    "shutdown_date": "2027-01-15",
-    "deprecation_date": "2027-01-15",
-    "replacement_models": null,
-    "deprecation_context": "Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Hosted on Anthropic infrastructureVersion 2: Hosted on Azure",
-    "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
-    "content_hash": "b409240017b82089",
-    "scraped_at": "2026-10-17T06:41:16.128603+00:00",
-    "first_observed": "2026-10-17",
-    "last_observed": "2026-10-17"
   },
   {
     "provider": "Azure",
@@ -6965,20 +6937,6 @@
   },
   {
     "provider": "Azure",
-    "model_id": "claude-opus-4-6",
-    "announcement_date": "2026-04-28",
-    "shutdown_date": "2027-02-02",
-    "deprecation_date": "2027-02-02",
-    "replacement_models": null,
-    "deprecation_context": "Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Hosted on Anthropic infrastructureVersion 2: Hosted on Azure",
-    "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
-    "content_hash": "8a74dc562a891924",
-    "scraped_at": "2026-08-28T13:55:33.561600+00:00",
-    "first_observed": "2026-04-28",
-    "last_observed": "2026-08-28"
-  },
-  {
-    "provider": "Azure",
     "model_id": "claude-opus-4-5",
     "announcement_date": "2026-04-28",
     "shutdown_date": "2027-02-22",
@@ -6990,22 +6948,6 @@
     "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
     "content_hash": "c41bcb5f12ca2176",
     "scraped_at": "2026-11-14T08:42:36.135663+00:00",
-    "first_observed": "2026-04-28",
-    "last_observed": "2026-11-14"
-  },
-  {
-    "provider": "Azure",
-    "model_id": "claude-haiku-4-5",
-    "announcement_date": "2026-04-28",
-    "shutdown_date": "2027-02-22",
-    "deprecation_date": "2027-02-22",
-    "replacement_models": [
-      "claude-haiku-5-5"
-    ],
-    "deprecation_context": "Anthropic Microsoft Foundry offers Claude models intwo versions: Version 1: Hosted on Anthropic infrastructureVersion 2: Hosted on Azure",
-    "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/model-lifecycle-retirement#timelines-for-foundry-models",
-    "content_hash": "c07aa495e9d33365",
-    "scraped_at": "2026-11-14T08:42:36.135780+00:00",
     "first_observed": "2026-04-28",
     "last_observed": "2026-11-14"
   },
